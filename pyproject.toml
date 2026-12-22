@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools==82.0.1", "wheel==0.47.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdp-shield"
+version = "1.1.0rc4"
+description = "Research-preview gateway for local identifier detection and privacy policy"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = "MIT"
+license-files = ["LICENSE"]
+dependencies = ["PyYAML>=6.0.3,<7"]
+
+[project.optional-dependencies]
+gateway = ["fastapi>=0.115,<1", "pydantic>=2.10,<3", "uvicorn>=0.34,<1"]
+benchmark = ["httpx>=0.28,<1"]
+dev = ["pytest>=8.4,<10", "httpx>=0.28,<1", "ruff==0.14.14"]
+
+[tool.setuptools.packages.find]
+include = ["pdp_shield*"]
+exclude = ["pdp_shield.dashboard", "pdp_shield.dashboard.*"]
+
+[tool.setuptools.data-files]
+"share/pdp-shield/policies" = [
+    "policies/us-financial-services.yaml",
+    "policies/us-general-privacy.yaml",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--strict-config --strict-markers"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]

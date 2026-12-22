@@ -1,0 +1,102 @@
+[
+  {
+    "sample_id": "gateway-test-0095",
+    "detected_types": [],
+    "expected_action": "block",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": true,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "392acc1da92100e36d4bb3607ceae302ee3bcd34d4f31f1a95759f5936ff98a0",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0119",
+    "detected_types": [],
+    "expected_action": "block",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": false,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "5f2d5e8416c1f67a898e5d1e49d9fea829330b931834f3a8e243f7543430baef",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0203",
+    "detected_types": [],
+    "expected_action": "block",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": false,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "9f6cf6719dc1852b3073fab09f1ef61c6d3f4d88c18d15258bf27302399faf7e",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0035",
+    "detected_types": [],
+    "expected_action": "redact",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": false,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "876b1b4ebba10535ca0bb83d329174d5f36c8d824b0dd9034f5810c2d3d3e56a",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0083",
+    "detected_types": [],
+    "expected_action": "redact",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": false,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "f9b2ad9749c4a58d1f0fbc2c00278ea484af8d1fed152051d1021ec0586c38fb",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0167",
+    "detected_types": [],
+    "expected_action": "redact",
+    "observed_action": "allow",
+    "reason_codes": [
+      "NO_RESTRICTED_FINDINGS"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": false,
+    "mock_received_unchanged_messages": true,
+    "outbound_sha256": "d263323770523fcad32b73276125527df30aa8e704670a954a776509e8ea57a8",
+    "independent_complete_leaks": 1
+  },
+  {
+    "sample_id": "gateway-test-0047",
+    "detected_types": [
+      "EMAIL"
+    ],
+    "expected_action": "replace",
+    "observed_action": "replace",
+    "reason_codes": [
+      "REPLACED"
+    ],
+    "status": 200,
+    "normalization_changed_prompt": true,
+    "mock_received_unchanged_messages": false,
+    "outbound_sha256": "79e630f879ab85fe25c3c9870342862ab4e06821eaccc98dfc2f372b5dec5177",
+    "independent_complete_leaks": 0
+  }
+]

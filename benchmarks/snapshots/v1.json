@@ -1,0 +1,19 @@
+{
+  "archived_files": {
+    "benchmarks/datasets/v1/gateway-development.jsonl": "300f7a08404f2875713b1f1ada57dae4f4eb8eeec5e79e73ee626dcef449044c",
+    "benchmarks/datasets/v1/gateway-test.jsonl": "76ec1cc0db4b9b58c0480d95b525cd5c8aca0f7290ca69d68918bbfcd3831a14",
+    "benchmarks/datasets/v1/gateway-validation.jsonl": "3ac1b2fc867f3961d0506064c9d95a3a6be0f853cf5833e26a0aec61e6ac0a1c",
+    "benchmarks/datasets/v1/manifest.json": "898a4086b570fce94a1204f08a573ceda41b102f381bc20c24324ec1d7a3ec08",
+    "benchmarks/datasets/v1/text-development.jsonl": "2e0c1f8d97e1bcaca97754a0643d2a1dee87564aa392926efa4cb9848364e14c",
+    "benchmarks/datasets/v1/text-test.jsonl": "db386700e61a62e19cca8dd47fd220f7ad9949eb95f51e0e28ff85afa8fb36e3",
+    "benchmarks/datasets/v1/text-validation.jsonl": "312ba2a6de8a03c189785a56d060affe3c255c0a707b8a5be61e7fd6d596f340",
+    "benchmarks/results/v1/error_analysis.json": "26633c3b05f215e7925db93282367e4b057c4cabe214a4902124807c0322f6c3",
+    "benchmarks/results/v1/gateway_results.csv": "43f57a30046263f34511e65b48db695a460273f5bcfb7ae9b2a917e933ecc613",
+    "benchmarks/results/v1/latency_results.csv": "a6f0eb16c27fb3b54b1b762e294923659d956aa93a5a6889d35754966aa6ba4b",
+    "benchmarks/results/v1/metrics.csv": "666f4f464f7a62483dad9db876283a03db0984d4fe233647930198736d0d9d9a",
+    "benchmarks/results/v1/metrics.json": "d448825338b304b948a4a0e5942e2dcd374bfa777c66e0efa8ecf97b5165286a",
+    "benchmarks/results/v1/per_entity_results.csv": "e8d3b6a57cd75005f77d9259b5c63568c9d8871a6b308500c46c5eeac0d66433"
+  },
+  "snapshot": "benchmarks/snapshots/v1.tar.gz",
+  "snapshot_sha256": "2d140a69a5023d23ff9982b4c61f451d727435e74c61f6ed743b4b9c0509e34e"
+}

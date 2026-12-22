@@ -1,0 +1,104 @@
+{
+  "files": {
+    "gateway-development.jsonl": {
+      "count": 150,
+      "scenarios": {
+        "allow_clean": 10,
+        "assistant_history": 10,
+        "card_redact": 10,
+        "detector_failure": 10,
+        "email_replace": 10,
+        "multi_value": 10,
+        "noisy_mixed": 10,
+        "noisy_protected": 10,
+        "operational_reference": 10,
+        "other_roles": 10,
+        "policy_failure": 10,
+        "policy_instruction": 10,
+        "split_context": 10,
+        "split_value": 10,
+        "unsupported": 10
+      },
+      "sha256": "58b67dd0339fb3664919f6cd127f55048f9bd9f0a159f390a51ee194db18ee98"
+    },
+    "gateway-test.jsonl": {
+      "count": 360,
+      "scenarios": {
+        "allow_clean": 24,
+        "assistant_history": 24,
+        "card_redact": 24,
+        "detector_failure": 24,
+        "email_replace": 24,
+        "multi_value": 24,
+        "noisy_mixed": 24,
+        "noisy_protected": 24,
+        "operational_reference": 24,
+        "other_roles": 24,
+        "policy_failure": 24,
+        "policy_instruction": 24,
+        "split_context": 24,
+        "split_value": 24,
+        "unsupported": 24
+      },
+      "sha256": "105c927ae447f4137ab468a2d2fbd7c35f57b4a37f3a9b153cdde419cd86d0b9"
+    },
+    "gateway-validation.jsonl": {
+      "count": 150,
+      "scenarios": {
+        "allow_clean": 10,
+        "assistant_history": 10,
+        "card_redact": 10,
+        "detector_failure": 10,
+        "email_replace": 10,
+        "multi_value": 10,
+        "noisy_mixed": 10,
+        "noisy_protected": 10,
+        "operational_reference": 10,
+        "other_roles": 10,
+        "policy_failure": 10,
+        "policy_instruction": 10,
+        "split_context": 10,
+        "split_value": 10,
+        "unsupported": 10
+      },
+      "sha256": "2d36972eb9c19e812c38830afbc919aea3b5bf174946192e17c96ec40e197061"
+    },
+    "text-development.jsonl": {
+      "count": 2000,
+      "scenarios": {
+        "clean_structured": 400,
+        "enterprise": 400,
+        "financial": 400,
+        "hard_negative": 400,
+        "noisy": 400
+      },
+      "sha256": "d90f7b6acc7afdeb7544fc699a3a1c1b37a91dbc5988b71a7fab6fd6ac2bc82e"
+    },
+    "text-test.jsonl": {
+      "count": 6000,
+      "scenarios": {
+        "clean_structured": 1200,
+        "enterprise": 1200,
+        "financial": 1200,
+        "hard_negative": 1200,
+        "noisy": 1200
+      },
+      "sha256": "359577bcaafd46e5e9465bf75c4f8cd561aac96dae46ca7cfd1fee190905e77b"
+    },
+    "text-validation.jsonl": {
+      "count": 2000,
+      "scenarios": {
+        "clean_structured": 400,
+        "enterprise": 400,
+        "financial": 400,
+        "hard_negative": 400,
+        "noisy": 400
+      },
+      "sha256": "0fa00f3a563da09bd37e9442c891293b8295343305dd0efcb40e4e4acc9bdaaa"
+    }
+  },
+  "max_cross_split_template_trigram_jaccard": 0.0,
+  "name": "PrivacyBench-US",
+  "seed": 20270119,
+  "version": 2
+}

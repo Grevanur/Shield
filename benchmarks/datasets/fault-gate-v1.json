@@ -1,0 +1,678 @@
+{
+  "cases": [
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 0. Contact: rc4-00@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-00",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 1. Contact: rc4-01@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-01",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 2. Contact: rc4-02@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-02",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 3. Contact: rc4-03@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-03",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 4. Contact: rc4-04@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-04",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 5. Contact: rc4-05@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-05",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 6. Contact: rc4-06@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-06",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 7. Contact: rc4-07@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-07",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 8. Contact: rc4-08@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-08",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 9. Contact: rc4-09@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-09",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 59,
+              "message_index": 0,
+              "start_offset": 37
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 10. Contact: rc4-10@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-10",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 59,
+              "message_index": 0,
+              "start_offset": 37
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "detector_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 11. Contact: rc4-11@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-detector_failure-11",
+      "scenario": "detector_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 0. Contact: rc4-00@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-00",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 1. Contact: rc4-01@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-01",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 2. Contact: rc4-02@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-02",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 3. Contact: rc4-03@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-03",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 4. Contact: rc4-04@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-04",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 5. Contact: rc4-05@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-05",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 6. Contact: rc4-06@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-06",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 7. Contact: rc4-07@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-07",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 8. Contact: rc4-08@example.invalid",
+            "role": "user"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-08",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 58,
+              "message_index": 0,
+              "start_offset": 36
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 9. Contact: rc4-09@example.invalid",
+            "role": "developer"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-09",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 59,
+              "message_index": 0,
+              "start_offset": 37
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 10. Contact: rc4-10@example.invalid",
+            "role": "system"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-10",
+      "scenario": "policy_failure"
+    },
+    {
+      "entities": [
+        {
+          "entity_type": "EMAIL",
+          "fragments": [
+            {
+              "end_offset": 59,
+              "message_index": 0,
+              "start_offset": 37
+            }
+          ]
+        }
+      ],
+      "expected_http_status": 503,
+      "expected_policy_action": "block",
+      "injected_failure": "policy_failure",
+      "request": {
+        "messages": [
+          {
+            "content": "Synthetic release check 11. Contact: rc4-11@example.invalid",
+            "role": "assistant"
+          }
+        ],
+        "model": "pdp-shield-mock"
+      },
+      "sample_id": "fault-gate-v1-policy_failure-11",
+      "scenario": "policy_failure"
+    }
+  ],
+  "cohort": "fault-gate-v1",
+  "scope": "synthetic fault coverage only"
+}

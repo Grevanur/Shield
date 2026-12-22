@@ -1,0 +1,14 @@
+{
+  "cohort": "50 inspected v2 extraction misses selected by frozen v1.1",
+  "outcomes": {
+    "US_ITIN": {
+      "blocked": 15
+    },
+    "US_PHONE": {
+      "redacted": 15
+    },
+    "US_SSN": {
+      "blocked": 20
+    }
+  }
+}

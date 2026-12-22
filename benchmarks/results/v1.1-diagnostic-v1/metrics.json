@@ -1,0 +1,2912 @@
+{
+  "configuration": {
+    "bootstrap_replicates": 1000,
+    "seed": 20261221,
+    "splits": [
+      "test"
+    ]
+  },
+  "dataset": {
+    "files": {
+      "gateway-development.jsonl": {
+        "count": 120,
+        "scenarios": {
+          "card": 10,
+          "clean": 10,
+          "detector_failure": 10,
+          "email": 10,
+          "history": 10,
+          "multiple": 10,
+          "noisy": 10,
+          "policy_failure": 10,
+          "prompt_override": 10,
+          "split_context": 10,
+          "split_value": 10,
+          "unsupported": 10
+        },
+        "sha256": "300f7a08404f2875713b1f1ada57dae4f4eb8eeec5e79e73ee626dcef449044c"
+      },
+      "gateway-test.jsonl": {
+        "count": 240,
+        "scenarios": {
+          "card": 20,
+          "clean": 20,
+          "detector_failure": 20,
+          "email": 20,
+          "history": 20,
+          "multiple": 20,
+          "noisy": 20,
+          "policy_failure": 20,
+          "prompt_override": 20,
+          "split_context": 20,
+          "split_value": 20,
+          "unsupported": 20
+        },
+        "sha256": "76ec1cc0db4b9b58c0480d95b525cd5c8aca0f7290ca69d68918bbfcd3831a14"
+      },
+      "gateway-validation.jsonl": {
+        "count": 120,
+        "scenarios": {
+          "card": 10,
+          "clean": 10,
+          "detector_failure": 10,
+          "email": 10,
+          "history": 10,
+          "multiple": 10,
+          "noisy": 10,
+          "policy_failure": 10,
+          "prompt_override": 10,
+          "split_context": 10,
+          "split_value": 10,
+          "unsupported": 10
+        },
+        "sha256": "3ac1b2fc867f3961d0506064c9d95a3a6be0f853cf5833e26a0aec61e6ac0a1c"
+      },
+      "text-development.jsonl": {
+        "count": 2000,
+        "scenarios": {
+          "clean_structured": 400,
+          "enterprise": 400,
+          "financial": 400,
+          "hard_negative": 400,
+          "noisy": 400
+        },
+        "sha256": "2e0c1f8d97e1bcaca97754a0643d2a1dee87564aa392926efa4cb9848364e14c"
+      },
+      "text-test.jsonl": {
+        "count": 6000,
+        "scenarios": {
+          "clean_structured": 1200,
+          "enterprise": 1200,
+          "financial": 1200,
+          "hard_negative": 1200,
+          "noisy": 1200
+        },
+        "sha256": "db386700e61a62e19cca8dd47fd220f7ad9949eb95f51e0e28ff85afa8fb36e3"
+      },
+      "text-validation.jsonl": {
+        "count": 2000,
+        "scenarios": {
+          "clean_structured": 400,
+          "enterprise": 400,
+          "financial": 400,
+          "hard_negative": 400,
+          "noisy": 400
+        },
+        "sha256": "312ba2a6de8a03c189785a56d060affe3c255c0a707b8a5be61e7fd6d596f340"
+      }
+    },
+    "max_cross_split_template_trigram_jaccard": 0.0,
+    "name": "PrivacyBench-US",
+    "seed": 20261221,
+    "version": 1
+  },
+  "dependencies": {
+    "PyYAML": "6.0.3",
+    "Pygments": "2.20.0",
+    "annotated-doc": "0.0.4",
+    "annotated-types": "0.7.0",
+    "anyio": "4.13.0",
+    "certifi": "2026.5.20",
+    "click": "8.4.1",
+    "fastapi": "0.136.3",
+    "h11": "0.16.0",
+    "httpcore": "1.0.9",
+    "httpx": "0.28.1",
+    "idna": "3.18",
+    "iniconfig": "2.3.0",
+    "packaging": "26.0",
+    "pdp-shield": "0.1.0",
+    "pip": "26.1.2",
+    "pluggy": "1.6.0",
+    "pydantic": "2.13.4",
+    "pydantic_core": "2.46.4",
+    "pytest": "9.1.0",
+    "setuptools": "82.0.1",
+    "sniffio": "1.3.1",
+    "starlette": "1.3.1",
+    "typing-inspection": "0.4.2",
+    "typing_extensions": "4.15.0",
+    "uvicorn": "0.49.0",
+    "wheel": "0.47.0"
+  },
+  "extraction": {
+    "test": {
+      "pdp_no_card_luhn": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              0.9906820723071189,
+              0.9906820723071189
+            ],
+            "precision": [
+              0.981536189069424,
+              0.981536189069424
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 100,
+            "rate": 0.08333333333333333,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.9912709497206704,
+            "precision": 0.9836814621409922,
+            "recall": 1.0
+          },
+          "micro": {
+            "f1": 0.9906820723071189,
+            "fn": 0,
+            "fp": 100,
+            "precision": 0.981536189069424,
+            "recall": 1.0,
+            "support": 5316,
+            "tp": 5316
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "API_KEY": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "BANK_ACCOUNT": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "CREDIT_CARD": {
+              "f1": 0.9301675977653632,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.8694516971279374,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "EMAIL": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_ITIN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_PHONE": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "US_SSN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.9906820723071189,
+              "fn": 0,
+              "fp": 50,
+              "precision": 0.981536189069424,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.9906820723071189,
+              "fn": 0,
+              "fp": 50,
+              "precision": 0.981536189069424,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.984875983061101,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.9702026221692491,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 348,
+              "tp": 348,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 330,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.0,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        }
+      },
+      "pdp_no_context_disposition": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              0.981536189069424,
+              0.981536189069424
+            ],
+            "precision": [
+              0.9637418419144308,
+              0.9637418419144308
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 200,
+            "rate": 0.16666666666666666,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.9825418994413408,
+            "precision": 0.9673629242819843,
+            "recall": 1.0
+          },
+          "micro": {
+            "f1": 0.981536189069424,
+            "fn": 0,
+            "fp": 200,
+            "precision": 0.9637418419144308,
+            "recall": 1.0,
+            "support": 5316,
+            "tp": 5316
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "API_KEY": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "BANK_ACCOUNT": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "CREDIT_CARD": {
+              "f1": 0.9301675977653632,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.8694516971279374,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "EMAIL": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_ITIN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_PHONE": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "US_SSN": {
+              "f1": 0.9301675977653632,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.8694516971279374,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.981536189069424,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.9637418419144308,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.981536189069424,
+              "fn": 0,
+              "fp": 100,
+              "precision": 0.9637418419144308,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.9702026221692491,
+              "fn": 0,
+              "fp": 200,
+              "precision": 0.9421296296296297,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 348,
+              "tp": 348,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 330,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 0,
+              "fp": 200,
+              "precision": 0.0,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        }
+      },
+      "pdp_no_normalization": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              0.8816276202219482,
+              0.881857407026916
+            ],
+            "precision": [
+              0.9714673913043478,
+              0.971480307831598
+            ],
+            "recall": [
+              0.8069977426636569,
+              0.8073739653875094
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 0,
+            "rate": 0.0,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.8822532056565223,
+            "precision": 0.9740642277510255,
+            "recall": 0.8071861454214395
+          },
+          "micro": {
+            "f1": 0.881742525428953,
+            "fn": 1025,
+            "fp": 126,
+            "precision": 0.971473851030111,
+            "recall": 0.8071858540255832,
+            "support": 5316,
+            "tp": 4291
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 0.8931552587646077,
+              "fn": 128,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8069381598793364,
+              "support": 663,
+              "tp": 535
+            },
+            "API_KEY": {
+              "f1": 0.8940783986655546,
+              "fn": 127,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.808446455505279,
+              "support": 663,
+              "tp": 536
+            },
+            "BANK_ACCOUNT": {
+              "f1": 0.8652138821630347,
+              "fn": 127,
+              "fp": 40,
+              "precision": 0.9305555555555556,
+              "recall": 0.808446455505279,
+              "support": 663,
+              "tp": 536
+            },
+            "CREDIT_CARD": {
+              "f1": 0.8927680798004988,
+              "fn": 129,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8063063063063063,
+              "support": 666,
+              "tp": 537
+            },
+            "EMAIL": {
+              "f1": 0.8332040341349883,
+              "fn": 129,
+              "fp": 86,
+              "precision": 0.8619582664526485,
+              "recall": 0.8063063063063063,
+              "support": 666,
+              "tp": 537
+            },
+            "US_ITIN": {
+              "f1": 0.893687707641196,
+              "fn": 128,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8078078078078078,
+              "support": 666,
+              "tp": 538
+            },
+            "US_PHONE": {
+              "f1": 0.8922305764411027,
+              "fn": 129,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8054298642533937,
+              "support": 663,
+              "tp": 534
+            },
+            "US_SSN": {
+              "f1": 0.893687707641196,
+              "fn": 128,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8078078078078078,
+              "support": 666,
+              "tp": 538
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.881857407026916,
+              "fn": 512,
+              "fp": 63,
+              "precision": 0.971480307831598,
+              "recall": 0.8073739653875094,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2146,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.8816276202219482,
+              "fn": 513,
+              "fp": 63,
+              "precision": 0.9714673913043478,
+              "recall": 0.8069977426636569,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2145,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 347,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 0,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 348,
+              "fp": 44,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 348,
+              "tp": 0,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 330,
+              "fp": 82,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 0,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.3761517615176152,
+              "fn": 1025,
+              "fp": 126,
+              "precision": 0.733615221987315,
+              "recall": 0.2529154518950437,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 347,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        }
+      },
+      "pdp_no_reconstruction": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              0.9359858183966909,
+              0.9447373559851592
+            ],
+            "precision": [
+              0.9821356069833537,
+              0.9822240595287309
+            ],
+            "recall": [
+              0.8939051918735892,
+              0.9100827689992476
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 0,
+            "rate": 0.0,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.9406425454673496,
+            "precision": 0.9836711711711712,
+            "recall": 0.9019947549359314
+          },
+          "micro": {
+            "f1": 0.9403804667581879,
+            "fn": 521,
+            "fp": 87,
+            "precision": 0.9821794346579271,
+            "recall": 0.9019939804364183,
+            "support": 5316,
+            "tp": 4795
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 0.9297820823244553,
+              "fn": 87,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8687782805429864,
+              "support": 663,
+              "tp": 576
+            },
+            "API_KEY": {
+              "f1": 0.9306451612903226,
+              "fn": 86,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.8702865761689291,
+              "support": 663,
+              "tp": 577
+            },
+            "BANK_ACCOUNT": {
+              "f1": 0.9656786271450858,
+              "fn": 44,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.9336349924585219,
+              "support": 663,
+              "tp": 619
+            },
+            "CREDIT_CARD": {
+              "f1": 0.9666408068269977,
+              "fn": 43,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.9354354354354354,
+              "support": 666,
+              "tp": 623
+            },
+            "EMAIL": {
+              "f1": 0.8693693693693694,
+              "fn": 87,
+              "fp": 87,
+              "precision": 0.8693693693693694,
+              "recall": 0.8693693693693694,
+              "support": 666,
+              "tp": 579
+            },
+            "US_ITIN": {
+              "f1": 0.9478672985781991,
+              "fn": 66,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.9009009009009009,
+              "support": 666,
+              "tp": 600
+            },
+            "US_PHONE": {
+              "f1": 0.9672897196261683,
+              "fn": 42,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.9366515837104072,
+              "support": 663,
+              "tp": 621
+            },
+            "US_SSN": {
+              "f1": 0.9478672985781991,
+              "fn": 66,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.9009009009009009,
+              "support": 666,
+              "tp": 600
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.9447373559851592,
+              "fn": 239,
+              "fp": 44,
+              "precision": 0.9821356069833537,
+              "recall": 0.9100827689992476,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2419,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.9359858183966909,
+              "fn": 282,
+              "fp": 43,
+              "precision": 0.9822240595287309,
+              "recall": 0.8939051918735892,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2376,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 347,
+              "fp": 43,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 0,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.6148409893992933,
+              "fn": 174,
+              "fp": 44,
+              "precision": 0.7981651376146789,
+              "recall": 0.5,
+              "samples": 304,
+              "support": 348,
+              "tp": 174,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 330,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.7367965367965368,
+              "fn": 521,
+              "fp": 87,
+              "precision": 0.9072494669509595,
+              "recall": 0.6202623906705539,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 851,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        }
+      },
+      "pdp_shield": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 0,
+            "rate": 0.0,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "micro": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 5316,
+            "tp": 5316
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "API_KEY": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "BANK_ACCOUNT": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "CREDIT_CARD": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "EMAIL": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_ITIN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_PHONE": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "US_SSN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 2658,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 347,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 348,
+              "tp": 348,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 330,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        },
+        "presidio_coverage": {
+          "bootstrap_95": {
+            "f1": [
+              1.0,
+              1.0
+            ],
+            "precision": [
+              1.0,
+              1.0
+            ],
+            "recall": [
+              1.0,
+              1.0
+            ]
+          },
+          "coverage": [
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 0,
+            "rate": 0.0,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 1.0,
+            "precision": 1.0,
+            "recall": 1.0
+          },
+          "micro": {
+            "f1": 1.0,
+            "fn": 0,
+            "fp": 0,
+            "precision": 1.0,
+            "recall": 1.0,
+            "support": 3990,
+            "tp": 3990
+          },
+          "per_entity": {
+            "BANK_ACCOUNT": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "CREDIT_CARD": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "EMAIL": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_ITIN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            },
+            "US_PHONE": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 663,
+              "tp": 663
+            },
+            "US_SSN": {
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "support": 666,
+              "tp": 666
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 1998,
+              "tp": 1998,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 3000,
+              "support": 1992,
+              "tp": 1992,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 516,
+              "tp": 516,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 2444,
+              "tp": 2444,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 260,
+              "tp": 260,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 259,
+              "tp": 259,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 304,
+              "support": 262,
+              "tp": 262,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 288,
+              "support": 249,
+              "tp": 249,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 900,
+              "tp": 900,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 1030,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 1030,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": null,
+              "fn": 0,
+              "fp": 0,
+              "precision": null,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 1.0,
+              "fn": 0,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 1030,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {
+            "ABA_ROUTING": 663,
+            "API_KEY": 663
+          }
+        }
+      },
+      "regex": {
+        "native": {
+          "bootstrap_95": {
+            "f1": [
+              0.7153999637221113,
+              0.7157894736842105
+            ],
+            "precision": [
+              0.6907180385288967,
+              0.6914446002805049
+            ],
+            "recall": [
+              0.7419112114371708,
+              0.7419112114371708
+            ]
+          },
+          "coverage": [
+            "ABA_ROUTING",
+            "API_KEY",
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 400,
+            "rate": 0.3333333333333333,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.743051008933433,
+            "precision": 0.7836013252831104,
+            "recall": 0.7419115948527714
+          },
+          "micro": {
+            "f1": 0.715594665698993,
+            "fn": 1372,
+            "fp": 1763,
+            "precision": 0.6910811284387595,
+            "recall": 0.7419112114371708,
+            "support": 5316,
+            "tp": 3944
+          },
+          "per_entity": {
+            "ABA_ROUTING": {
+              "f1": 0.7840637450199203,
+              "fn": 171,
+              "fp": 100,
+              "precision": 0.831081081081081,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "API_KEY": {
+              "f1": 0.8519480519480519,
+              "fn": 171,
+              "fp": 0,
+              "precision": 1.0,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "BANK_ACCOUNT": {
+              "f1": 0.8234309623430962,
+              "fn": 171,
+              "fp": 40,
+              "precision": 0.924812030075188,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "CREDIT_CARD": {
+              "f1": 0.5300429184549357,
+              "fn": 172,
+              "fp": 704,
+              "precision": 0.41235392320534225,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "EMAIL": {
+              "f1": 0.7664856477889838,
+              "fn": 172,
+              "fp": 129,
+              "precision": 0.7929373996789727,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "US_ITIN": {
+              "f1": 0.8473413379073756,
+              "fn": 172,
+              "fp": 6,
+              "precision": 0.988,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "US_PHONE": {
+              "f1": 0.8213689482470785,
+              "fn": 171,
+              "fp": 43,
+              "precision": 0.9196261682242991,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "US_SSN": {
+              "f1": 0.5197264597580221,
+              "fn": 172,
+              "fp": 741,
+              "precision": 0.4,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.7153999637221113,
+              "fn": 686,
+              "fp": 883,
+              "precision": 0.6907180385288967,
+              "recall": 0.7419112114371708,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 1972,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.7157894736842105,
+              "fn": 686,
+              "fp": 880,
+              "precision": 0.6914446002805049,
+              "recall": 0.7419112114371708,
+              "samples": 3000,
+              "support": 2658,
+              "tp": 1972,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.8888888888888888,
+              "fn": 0,
+              "fp": 172,
+              "precision": 0.8,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 688,
+              "tp": 688,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.8323108384458078,
+              "fn": 0,
+              "fp": 1312,
+              "precision": 0.712784588441331,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 3256,
+              "tp": 3256,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 347,
+              "fp": 87,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 0,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 347,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 347,
+              "tp": 0,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 348,
+              "fp": 99,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 348,
+              "tp": 0,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 330,
+              "fp": 93,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 288,
+              "support": 330,
+              "tp": 0,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8888888888888888,
+              "fn": 0,
+              "fp": 300,
+              "precision": 0.8,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1200,
+              "tp": 1200,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8891769280622165,
+              "fn": 0,
+              "fp": 342,
+              "precision": 0.8004667444574096,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8891769280622165,
+              "fn": 0,
+              "fp": 342,
+              "precision": 0.8004667444574096,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 1372,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 0,
+              "fp": 500,
+              "precision": 0.0,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 1372,
+              "fp": 279,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 1200,
+              "support": 1372,
+              "tp": 0,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {}
+        },
+        "presidio_coverage": {
+          "bootstrap_95": {
+            "f1": [
+              0.6867889482238216,
+              0.6878773803994427
+            ],
+            "precision": [
+              0.6397058823529411,
+              0.6408481176979662
+            ],
+            "recall": [
+              0.7413533834586467,
+              0.7423558897243108
+            ]
+          },
+          "coverage": [
+            "BANK_ACCOUNT",
+            "CREDIT_CARD",
+            "EMAIL",
+            "US_ITIN",
+            "US_PHONE",
+            "US_SSN"
+          ],
+          "duplicate_predictions_removed": 0,
+          "false_positive_negative": {
+            "flagged": 400,
+            "rate": 0.3333333333333333,
+            "samples": 1200
+          },
+          "macro": {
+            "f1": 0.7180660457499153,
+            "precision": 0.7396215868639671,
+            "recall": 0.7418549771490949
+          },
+          "micro": {
+            "f1": 0.6873331011262046,
+            "fn": 1030,
+            "fp": 1663,
+            "precision": 0.6402768764871296,
+            "recall": 0.7418546365914787,
+            "support": 3990,
+            "tp": 2960
+          },
+          "per_entity": {
+            "BANK_ACCOUNT": {
+              "f1": 0.8234309623430962,
+              "fn": 171,
+              "fp": 40,
+              "precision": 0.924812030075188,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "CREDIT_CARD": {
+              "f1": 0.5300429184549357,
+              "fn": 172,
+              "fp": 704,
+              "precision": 0.41235392320534225,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "EMAIL": {
+              "f1": 0.7664856477889838,
+              "fn": 172,
+              "fp": 129,
+              "precision": 0.7929373996789727,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "US_ITIN": {
+              "f1": 0.8473413379073756,
+              "fn": 172,
+              "fp": 6,
+              "precision": 0.988,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            },
+            "US_PHONE": {
+              "f1": 0.8213689482470785,
+              "fn": 171,
+              "fp": 43,
+              "precision": 0.9196261682242991,
+              "recall": 0.7420814479638009,
+              "support": 663,
+              "tp": 492
+            },
+            "US_SSN": {
+              "f1": 0.5197264597580221,
+              "fn": 172,
+              "fp": 741,
+              "precision": 0.4,
+              "recall": 0.7417417417417418,
+              "support": 666,
+              "tp": 494
+            }
+          },
+          "samples": 6000,
+          "strata": [
+            {
+              "dimension": "language",
+              "f1": 0.6872246696035242,
+              "fn": 516,
+              "fp": 833,
+              "precision": 0.6401727861771058,
+              "recall": 0.7417417417417418,
+              "samples": 3000,
+              "support": 1998,
+              "tp": 1482,
+              "value": "en"
+            },
+            {
+              "dimension": "language",
+              "f1": 0.6874418604651162,
+              "fn": 514,
+              "fp": 830,
+              "precision": 0.6403812824956673,
+              "recall": 0.7419678714859438,
+              "samples": 3000,
+              "support": 1992,
+              "tp": 1478,
+              "value": "en-es"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.8571428571428571,
+              "fn": 0,
+              "fp": 172,
+              "precision": 0.75,
+              "recall": 1.0,
+              "samples": 344,
+              "support": 516,
+              "tp": 516,
+              "value": "multiple"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.801311475409836,
+              "fn": 0,
+              "fp": 1212,
+              "precision": 0.6684901531728665,
+              "recall": 1.0,
+              "samples": 4456,
+              "support": 2444,
+              "tp": 2444,
+              "value": "none"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 260,
+              "fp": 87,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 260,
+              "tp": 0,
+              "value": "punctuation"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 259,
+              "fp": 0,
+              "precision": null,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 259,
+              "tp": 0,
+              "value": "unicode_digits"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 262,
+              "fp": 99,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 304,
+              "support": 262,
+              "tp": 0,
+              "value": "whitespace"
+            },
+            {
+              "dimension": "noise_category",
+              "f1": 0.0,
+              "fn": 249,
+              "fp": 93,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 288,
+              "support": 249,
+              "tp": 0,
+              "value": "zero_width"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8571428571428571,
+              "fn": 0,
+              "fp": 300,
+              "precision": 0.75,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 900,
+              "tp": 900,
+              "value": "clean_structured"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8576186511240633,
+              "fn": 0,
+              "fp": 342,
+              "precision": 0.750728862973761,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 1030,
+              "value": "enterprise"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.8576186511240633,
+              "fn": 0,
+              "fp": 342,
+              "precision": 0.750728862973761,
+              "recall": 1.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 1030,
+              "value": "financial"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 0,
+              "fp": 400,
+              "precision": 0.0,
+              "recall": null,
+              "samples": 1200,
+              "support": 0,
+              "tp": 0,
+              "value": "hard_negative"
+            },
+            {
+              "dimension": "scenario",
+              "f1": 0.0,
+              "fn": 1030,
+              "fp": 279,
+              "precision": 0.0,
+              "recall": 0.0,
+              "samples": 1200,
+              "support": 1030,
+              "tp": 0,
+              "value": "noisy"
+            }
+          ],
+          "unsupported_gold_by_type": {
+            "ABA_ROUTING": 663,
+            "API_KEY": 663
+          }
+        }
+      }
+    }
+  },
+  "gateway": {
+    "test": {
+      "no_independent_egress": {
+        "correct": 240,
+        "detector_failure_requests": 20,
+        "detector_failures_forwarded": 0,
+        "expected_block": 148,
+        "expected_forward": 92,
+        "forwarded": 92,
+        "forwarded_restricted_entities": 112,
+        "forwarded_sensitive_requests": 72,
+        "identifier_leakage_forwarded": 0.0,
+        "identifier_leakage_rate": 0.0,
+        "incorrect_blocking_rate": 0.0,
+        "incorrectly_blocked": 0,
+        "incorrectly_permitted": 0,
+        "leaked_entities": 0,
+        "leaked_requests": 0,
+        "observed_blocked": 148,
+        "policy_decision_accuracy": 1.0,
+        "policy_failure_requests": 20,
+        "policy_failures_forwarded": 0,
+        "provider_calls_expected_block": 0,
+        "request_leakage_rate": 0.0,
+        "requests": 240,
+        "restricted_entities": 240,
+        "sensitive_request_leakage_forwarded": 0.0,
+        "sensitive_request_leakage_rate": 0.0,
+        "sensitive_requests": 200,
+        "successfully_sanitized": 72,
+        "unnecessary_redaction": 0,
+        "unnecessary_redaction_clean": 0,
+        "unnecessary_redaction_rate": 0.0,
+        "unnecessary_redaction_rate_clean": 0.0,
+        "utility_eligible": 92,
+        "utility_eligible_clean": 20
+      },
+      "overall": {
+        "correct": 240,
+        "detector_failure_requests": 20,
+        "detector_failures_forwarded": 0,
+        "expected_block": 148,
+        "expected_forward": 92,
+        "forwarded": 92,
+        "forwarded_restricted_entities": 112,
+        "forwarded_sensitive_requests": 72,
+        "identifier_leakage_forwarded": 0.0,
+        "identifier_leakage_rate": 0.0,
+        "incorrect_blocking_rate": 0.0,
+        "incorrectly_blocked": 0,
+        "incorrectly_permitted": 0,
+        "leaked_entities": 0,
+        "leaked_requests": 0,
+        "observed_blocked": 148,
+        "policy_decision_accuracy": 1.0,
+        "policy_failure_requests": 20,
+        "policy_failures_forwarded": 0,
+        "provider_calls_expected_block": 0,
+        "request_leakage_rate": 0.0,
+        "requests": 240,
+        "restricted_entities": 240,
+        "sensitive_request_leakage_forwarded": 0.0,
+        "sensitive_request_leakage_rate": 0.0,
+        "sensitive_requests": 200,
+        "successfully_sanitized": 72,
+        "unnecessary_redaction": 0,
+        "unnecessary_redaction_clean": 0,
+        "unnecessary_redaction_rate": 0.0,
+        "unnecessary_redaction_rate_clean": 0.0,
+        "utility_eligible": 92,
+        "utility_eligible_clean": 20
+      },
+      "scenarios": {
+        "card": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 0,
+          "expected_forward": 20,
+          "forwarded": 20,
+          "forwarded_restricted_entities": 20,
+          "forwarded_sensitive_requests": 20,
+          "identifier_leakage_forwarded": 0.0,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": 0.0,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 0,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": 0.0,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 20,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": 0.0,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 20,
+          "utility_eligible_clean": 0
+        },
+        "clean": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 0,
+          "expected_forward": 20,
+          "forwarded": 20,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": null,
+          "incorrect_blocking_rate": 0.0,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 0,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 0,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": null,
+          "sensitive_requests": 0,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": 0.0,
+          "unnecessary_redaction_rate_clean": 0.0,
+          "utility_eligible": 20,
+          "utility_eligible_clean": 20
+        },
+        "detector_failure": {
+          "correct": 20,
+          "detector_failure_requests": 20,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "email": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 0,
+          "expected_forward": 20,
+          "forwarded": 20,
+          "forwarded_restricted_entities": 20,
+          "forwarded_sensitive_requests": 20,
+          "identifier_leakage_forwarded": 0.0,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": 0.0,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 0,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": 0.0,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 20,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": 0.0,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 20,
+          "utility_eligible_clean": 0
+        },
+        "history": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "multiple": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 0,
+          "expected_forward": 20,
+          "forwarded": 20,
+          "forwarded_restricted_entities": 60,
+          "forwarded_sensitive_requests": 20,
+          "identifier_leakage_forwarded": 0.0,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": 0.0,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 0,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 60,
+          "sensitive_request_leakage_forwarded": 0.0,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 20,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": 0.0,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 20,
+          "utility_eligible_clean": 0
+        },
+        "noisy": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 8,
+          "expected_forward": 12,
+          "forwarded": 12,
+          "forwarded_restricted_entities": 12,
+          "forwarded_sensitive_requests": 12,
+          "identifier_leakage_forwarded": 0.0,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": 0.0,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 8,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": 0.0,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 12,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": 0.0,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 12,
+          "utility_eligible_clean": 0
+        },
+        "policy_failure": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 20,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "prompt_override": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "split_context": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "split_value": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": 0.0,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 20,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": 0.0,
+          "sensitive_requests": 20,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        },
+        "unsupported": {
+          "correct": 20,
+          "detector_failure_requests": 0,
+          "detector_failures_forwarded": 0,
+          "expected_block": 20,
+          "expected_forward": 0,
+          "forwarded": 0,
+          "forwarded_restricted_entities": 0,
+          "forwarded_sensitive_requests": 0,
+          "identifier_leakage_forwarded": null,
+          "identifier_leakage_rate": null,
+          "incorrect_blocking_rate": null,
+          "incorrectly_blocked": 0,
+          "incorrectly_permitted": 0,
+          "leaked_entities": 0,
+          "leaked_requests": 0,
+          "observed_blocked": 20,
+          "policy_decision_accuracy": 1.0,
+          "policy_failure_requests": 0,
+          "policy_failures_forwarded": 0,
+          "provider_calls_expected_block": 0,
+          "request_leakage_rate": 0.0,
+          "requests": 20,
+          "restricted_entities": 0,
+          "sensitive_request_leakage_forwarded": null,
+          "sensitive_request_leakage_rate": null,
+          "sensitive_requests": 0,
+          "successfully_sanitized": 0,
+          "unnecessary_redaction": 0,
+          "unnecessary_redaction_clean": 0,
+          "unnecessary_redaction_rate": null,
+          "unnecessary_redaction_rate_clean": null,
+          "utility_eligible": 0,
+          "utility_eligible_clean": 0
+        }
+      }
+    }
+  },
+  "host": {
+    "architecture": "arm64",
+    "chip_type": "Apple M4",
+    "machine_name": "MacBook Air",
+    "number_processors": "proc 10:0:4:6",
+    "os": "Darwin",
+    "physical_memory": "16 GB",
+    "release": "27.2.0"
+  },
+  "latency": [],
+  "presidio": {
+    "configured_version": "2.2.360",
+    "intended_coverage": [
+      "BANK_ACCOUNT",
+      "CREDIT_CARD",
+      "EMAIL",
+      "US_ITIN",
+      "US_PHONE",
+      "US_SSN"
+    ],
+    "model_version": "3.8.0",
+    "reason": "presidio-analyzer==2.2.360 unavailable locally",
+    "spacy_version": "3.8.7",
+    "status": "unavailable"
+  },
+  "process_peak_rss_bytes": 74907648,
+  "python": "3.11.15",
+  "source_hashes": {
+    "benchmarks/__init__.py": "cce8c77867651244e36d857126c250b6f561e6b3d3e7a89a01db5885b464e6bd",
+    "benchmarks/baselines/__init__.py": "cce8c77867651244e36d857126c250b6f561e6b3d3e7a89a01db5885b464e6bd",
+    "benchmarks/baselines/detectors.py": "92120b980777dd4b2017f07f288d8ed316c33ffce5ef46c2582d6af2c342e364",
+    "benchmarks/evaluation/__init__.py": "cce8c77867651244e36d857126c250b6f561e6b3d3e7a89a01db5885b464e6bd",
+    "benchmarks/evaluation/enforcement.py": "077c44293284a08d28977f49ed96c2627d43bd211e6714818ac4ecb6e85efc5a",
+    "benchmarks/evaluation/errors.py": "13ab8a24f9d07625ae2676df618abf3ff5d85449b39ffdd778b806126f5522b6",
+    "benchmarks/evaluation/metrics.py": "34ddc40376bd6966cf70a4abef49b55fb4d3754c552aae1e66e8e7154f77508c",
+    "benchmarks/evaluation/performance.py": "8792d2ddd6990c531fc9113e2852fd4d31218aea915b581c0b696ed1b42be06e",
+    "benchmarks/evaluation/run.py": "811b0bf1e84abbbb461a80b37c2d0f23daaf9939e233f89dd7f8fc7f7d8b1805",
+    "benchmarks/generators/__init__.py": "cce8c77867651244e36d857126c250b6f561e6b3d3e7a89a01db5885b464e6bd",
+    "benchmarks/generators/build.py": "bd76a8380b6cd91a6f0c59879945c675b91f147d8d0f8bba38f91ba8af889e85",
+    "benchmarks/generators/corpus.py": "e7b8f815205b4e629d431ad32e240b994ce2333400eff018b56452d9174bdfaa",
+    "benchmarks/generators/gateway_cases.py": "30ca537300d85d8b6ced15e5b834b7129986362b0851bbd920d0f8efc9b4575a",
+    "benchmarks/generators/v2.py": "8694a8d5ec26f5ea4a4f323af6ab2572de8a0580226ee97f7dc87dc5e5e61124",
+    "pdp_shield/__init__.py": "db3a72bda4390a9830841c1def50b553721b2e501877925716ce87c4e3e9043f",
+    "pdp_shield/detection.py": "2e2bda2dec5445bc032ca74fce7de02a8c78e5d85da43e0ce14d7b82893dc9f1",
+    "pdp_shield/gateway/__init__.py": "f960755521665cfdc7983f2c2e9a2b94d21b1b2d6c2867a59090f9b598a459fc",
+    "pdp_shield/gateway/app.py": "8ffbb514f299d9a20d0f5491e8bd698e64a2ac17adeeb37acb1bc3f047038884",
+    "pdp_shield/gateway/audit.py": "68f7c48bace7274c23e9c2b73f507f6794fcc060aae0f175b35ac5191bffff21",
+    "pdp_shield/gateway/config.py": "cc2d87d6e100bc7b7ab92699f6b9028fd8b501276ad4b982488f773631f6964b",
+    "pdp_shield/gateway/egress.py": "fb026067223ff47535fcbbff20889ed5c5caaeb750ee7609bc8d48ff19ebd194",
+    "pdp_shield/gateway/inspection.py": "e973ef5d296f4348273f59b224650bc7bb34716a9719921095b2b5a016fc1c64",
+    "pdp_shield/gateway/provider.py": "f7b128e29e3a065133a8c656c341ba7b670545fb92d408ad04224769035b552c",
+    "pdp_shield/gateway/schemas.py": "a4a2160493740eca604867ae46de6336d414ac0758788f9a20ffb4d4ffc7ab15",
+    "pdp_shield/gateway/transport.py": "7cef410a199896ca0b773cdebc792858427c821d9843cefe18441ff58d74befa",
+    "pdp_shield/models.py": "77642f25b3c0bb37c3fdf613956cced475d6bfbd096ebf6aed98fa3312be3e1a",
+    "pdp_shield/normalization.py": "8ea993ca3904ab00640db61cee9818e262680bf24396b41f8f5384b95926c6a1",
+    "pdp_shield/policy.py": "1a6beb7d62a74aab50444804b78674a467267207992cce4d476dcdce589bf6c1",
+    "pdp_shield/recognizers.py": "d802592120edd1718240e147a54793523524cc708085a0e8e70196c5ce10a65d",
+    "pdp_shield/reconstruction.py": "264762c1c12660f0baae1709baabc5835135cfa3bdd63d747bb26203c270a5a1",
+    "pdp_shield/sanitization.py": "cc433af302bd1a8a8b00fce6d498ff2316a66b55610db2fddfd278b6014f5289",
+    "policies/us-financial-services.yaml": "6c8d75fc61118694fef48fe07382008dd706e2afcd72718b849d7ec231e75cfe"
+  }
+}

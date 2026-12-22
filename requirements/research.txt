@@ -1,0 +1,5 @@
+# Optional in-process client used by the benchmark and synthetic demo.
+-r runtime.txt
+certifi==2026.5.20
+httpcore==1.0.9
+httpx==0.28.1

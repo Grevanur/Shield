@@ -1,0 +1,6494 @@
+{
+  "extraction_native": {
+    "development": {
+      "pdp_no_card_luhn": [
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                70,
+                86
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00099",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                77,
+                93
+              ],
+              "template": "catalog-repair-es"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00149",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                70,
+                86
+              ],
+              "template": "catalog-repair"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 4,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00653",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00893",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_context_disposition": [
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                66,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                66,
+                81
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00104",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                73,
+                89
+              ],
+              "template": "catalog-repair-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                71,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                71,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                78,
+                89
+              ],
+              "template": "catalog-repair-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 4,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00653",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00893",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_normalization": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 40,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                59
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                91,
+                104
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 39,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                66
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                74,
+                87
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                65
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 38,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                91,
+                106
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                78
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                75
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                100
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                76
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                81,
+                99
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 35,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                79,
+                91
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                77
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 26,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                60,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                62,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 26,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 11,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                145,
+                178
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                84,
+                117
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                84,
+                117
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_reconstruction": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 39,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                100
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                60,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                62,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 34,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                75
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 33,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                59
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                91,
+                104
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 33,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                66
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                65
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                65
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 31,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                75
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00133",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                75
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 29,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                77
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                77
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 28,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                77
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00193",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                81
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_shield": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                69
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                81
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 4,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00653",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00893",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "regex": [
+        {
+          "category": "type_mismatch",
+          "count": 171,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00025",
+              "scenario": "clean_structured",
+              "span": [
+                "US_SSN",
+                60,
+                69
+              ],
+              "template": "kiosk-receipt"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00026",
+              "scenario": "financial",
+              "span": [
+                "US_SSN",
+                89,
+                98
+              ],
+              "template": "wire-callback"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00027",
+              "scenario": "enterprise",
+              "span": [
+                "US_SSN",
+                68,
+                77
+              ],
+              "template": "warehouse-handoff"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 168,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "CREDIT_CARD",
+                61,
+                75
+              ],
+              "template": "kiosk-receipt"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00031",
+              "scenario": "financial",
+              "span": [
+                "CREDIT_CARD",
+                90,
+                104
+              ],
+              "template": "wire-callback"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00032",
+              "scenario": "enterprise",
+              "span": [
+                "CREDIT_CARD",
+                69,
+                83
+              ],
+              "template": "warehouse-handoff"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 168,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "BANK_ACCOUNT",
+                61,
+                75
+              ],
+              "template": "kiosk-receipt"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00031",
+              "scenario": "financial",
+              "span": [
+                "BANK_ACCOUNT",
+                90,
+                104
+              ],
+              "template": "wire-callback"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00032",
+              "scenario": "enterprise",
+              "span": [
+                "BANK_ACCOUNT",
+                69,
+                83
+              ],
+              "template": "warehouse-handoff"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 80,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                66,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                70,
+                86
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                66,
+                81
+              ],
+              "template": "catalog-repair"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 48,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                59
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                91,
+                104
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                63
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 48,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                66
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                65
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                74,
+                87
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 47,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                100
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                55,
+                97
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 47,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                62,
+                77
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                91,
+                106
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 44,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                75
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                72
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 44,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                65,
+                77
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                79,
+                91
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                71,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                71,
+                82
+              ],
+              "template": "catalog-repair"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-development-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                78,
+                89
+              ],
+              "template": "catalog-repair-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                60,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                62,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-development-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                93
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                90
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 29,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                75
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                108,
+                132
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                81,
+                99
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 19,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                59,
+                76
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                62,
+                79
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00253",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                60,
+                76
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 19,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                76
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                79
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00253",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                55,
+                76
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 15,
+          "direction": "false_positive",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-development-00033",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                67,
+                78
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-development-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                67,
+                77
+              ],
+              "template": "portable-scanner"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-development-00433",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                71,
+                81
+              ],
+              "template": "portable-scanner"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 11,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                145,
+                178
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                84,
+                117
+              ],
+              "template": "portable-scanner-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-development-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                84,
+                117
+              ],
+              "template": "portable-scanner-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ]
+    },
+    "test": {
+      "pdp_no_card_luhn": [
+        {
+          "category": "unmatched",
+          "count": 120,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                84,
+                100
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00099",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                86,
+                102
+              ],
+              "template": "equipment-ledger-es"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00149",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                84,
+                100
+              ],
+              "template": "equipment-ledger"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 20,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_context_disposition": [
+        {
+          "category": "unmatched",
+          "count": 120,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                95
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00104",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                82,
+                98
+              ],
+              "template": "equipment-ledger-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 120,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                85,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                85,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                87,
+                98
+              ],
+              "template": "equipment-ledger-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 20,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_normalization": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 117,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                67
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                99,
+                112
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 117,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                74
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                82,
+                95
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                73
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 116,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                99,
+                114
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                86
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 109,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                116,
+                136
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                89,
+                106
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 108,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                83
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 108,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                108
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 108,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                87,
+                99
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                85
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 75,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                73,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                70,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 75,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                153,
+                184
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                92,
+                123
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                92,
+                123
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_reconstruction": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 116,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                108
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                73,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                70,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 100,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                83
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 100,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 97,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                67
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                99,
+                112
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 97,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                74
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                73
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                73
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 92,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                116,
+                136
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00133",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                80
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 85,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                85
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                85
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 83,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                85
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00193",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                89
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_shield": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 20,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                89
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 15,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                77
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "regex": [
+        {
+          "category": "type_mismatch",
+          "count": 518,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00025",
+              "scenario": "clean_structured",
+              "span": [
+                "US_SSN",
+                81,
+                90
+              ],
+              "template": "credential-slip"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00026",
+              "scenario": "financial",
+              "span": [
+                "US_SSN",
+                90,
+                99
+              ],
+              "template": "escrow-statement"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00027",
+              "scenario": "enterprise",
+              "span": [
+                "US_SSN",
+                89,
+                98
+              ],
+              "template": "internal-runbook"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 507,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "CREDIT_CARD",
+                82,
+                96
+              ],
+              "template": "credential-slip"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00031",
+              "scenario": "financial",
+              "span": [
+                "CREDIT_CARD",
+                91,
+                105
+              ],
+              "template": "escrow-statement"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00032",
+              "scenario": "enterprise",
+              "span": [
+                "CREDIT_CARD",
+                90,
+                104
+              ],
+              "template": "internal-runbook"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 507,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "BANK_ACCOUNT",
+                82,
+                96
+              ],
+              "template": "credential-slip"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00031",
+              "scenario": "financial",
+              "span": [
+                "BANK_ACCOUNT",
+                91,
+                105
+              ],
+              "template": "escrow-statement"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00032",
+              "scenario": "enterprise",
+              "span": [
+                "BANK_ACCOUNT",
+                90,
+                104
+              ],
+              "template": "internal-runbook"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 240,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                84,
+                100
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                95
+              ],
+              "template": "equipment-ledger"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 142,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                67
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                99,
+                112
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                55,
+                71
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 142,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                74
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                60,
+                73
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                82,
+                95
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 141,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                108
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                63,
+                105
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 141,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                70,
+                85
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                99,
+                114
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 133,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                83
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                69,
+                80
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 133,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                86
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                73,
+                85
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                87,
+                99
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 120,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                85,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                85,
+                96
+              ],
+              "template": "equipment-ledger"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-test-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                87,
+                98
+              ],
+              "template": "equipment-ledger-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                73,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                70,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 100,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                99
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                64,
+                96
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 96,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                116,
+                136
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                89,
+                106
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 46,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                67,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                70,
+                84
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00413",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                71,
+                84
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 46,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                80
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                84
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00413",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                84
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 42,
+          "direction": "false_positive",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                75,
+                85
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-test-00433",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                79,
+                89
+              ],
+              "template": "partner-migration"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-test-00513",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                76,
+                86
+              ],
+              "template": "partner-migration"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                153,
+                184
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                92,
+                123
+              ],
+              "template": "partner-migration-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-test-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                92,
+                123
+              ],
+              "template": "partner-migration-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ]
+    },
+    "validation": {
+      "pdp_no_card_luhn": [
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                78,
+                94
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00099",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                96
+              ],
+              "template": "fulfillment-tally-es"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00149",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                78,
+                94
+              ],
+              "template": "fulfillment-tally"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_context_disposition": [
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                74,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                74,
+                89
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00104",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                76,
+                92
+              ],
+              "template": "fulfillment-tally-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                79,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                79,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                81,
+                92
+              ],
+              "template": "fulfillment-tally-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_normalization": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 40,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                62
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                94,
+                107
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 39,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                69
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                70,
+                83
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                68
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 38,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                87,
+                102
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                81
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                78
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                103
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 36,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                79
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                111,
+                135
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                77,
+                97
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 35,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                75,
+                87
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                80
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 26,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                63,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 26,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 11,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                141,
+                176
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                80,
+                115
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                80,
+                115
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_reconstruction": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 39,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                103
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                63,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 34,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                78
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 33,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                62
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                94,
+                107
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 33,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                69
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                68
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                68
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 31,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                78
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                111,
+                135
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00133",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                78
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 29,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                80
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                80
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 28,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                80
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00193",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                84
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_shield": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00423",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00663",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                72
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 6,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00403",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00643",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00883",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                84
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 5,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00288",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-01008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "regex": [
+        {
+          "category": "type_mismatch",
+          "count": 171,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00025",
+              "scenario": "clean_structured",
+              "span": [
+                "US_SSN",
+                81,
+                90
+              ],
+              "template": "keypad-confirmation"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00026",
+              "scenario": "financial",
+              "span": [
+                "US_SSN",
+                88,
+                97
+              ],
+              "template": "reversal-desk"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00027",
+              "scenario": "enterprise",
+              "span": [
+                "US_SSN",
+                73,
+                82
+              ],
+              "template": "calendar-invite"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 168,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "CREDIT_CARD",
+                82,
+                96
+              ],
+              "template": "keypad-confirmation"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00031",
+              "scenario": "financial",
+              "span": [
+                "CREDIT_CARD",
+                89,
+                103
+              ],
+              "template": "reversal-desk"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00032",
+              "scenario": "enterprise",
+              "span": [
+                "CREDIT_CARD",
+                74,
+                88
+              ],
+              "template": "calendar-invite"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 168,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "BANK_ACCOUNT",
+                82,
+                96
+              ],
+              "template": "keypad-confirmation"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00031",
+              "scenario": "financial",
+              "span": [
+                "BANK_ACCOUNT",
+                89,
+                103
+              ],
+              "template": "reversal-desk"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00032",
+              "scenario": "enterprise",
+              "span": [
+                "BANK_ACCOUNT",
+                74,
+                88
+              ],
+              "template": "calendar-invite"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 80,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00004",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                74,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                78,
+                94
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                74,
+                89
+              ],
+              "template": "fulfillment-tally"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 48,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                62
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                94,
+                107
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                66
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 48,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                69
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                55,
+                68
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                70,
+                83
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 47,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                103
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                58,
+                100
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 47,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                65,
+                80
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                87,
+                102
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 44,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                78
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                64,
+                75
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 44,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                81
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                68,
+                80
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                75,
+                87
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00009",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                79,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                79,
+                90
+              ],
+              "template": "fulfillment-tally"
+            },
+            {
+              "noise": "none",
+              "sample_id": "v2-text-validation-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                81,
+                92
+              ],
+              "template": "fulfillment-tally-es"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                63,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                68,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                65,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 34,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "mixed_separators",
+              "sample_id": "v2-text-validation-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                98
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                95
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 29,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                78
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00068",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                111,
+                135
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                77,
+                97
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 19,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                62,
+                79
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                65,
+                82
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00253",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                63,
+                79
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 19,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                79
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                82
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00253",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                79
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 12,
+          "direction": "false_positive",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "punctuation_component",
+              "sample_id": "v2-text-validation-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                70,
+                80
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "wide_spacing",
+              "sample_id": "v2-text-validation-00433",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                74,
+                84
+              ],
+              "template": "speech-notes"
+            },
+            {
+              "noise": "component_spacing",
+              "sample_id": "v2-text-validation-00513",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                71,
+                81
+              ],
+              "template": "speech-notes"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 11,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00113",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                141,
+                176
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                80,
+                115
+              ],
+              "template": "speech-notes-es"
+            },
+            {
+              "noise": "script_and_invisible",
+              "sample_id": "v2-text-validation-00458",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                80,
+                115
+              ],
+              "template": "speech-notes-es"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ]
+    }
+  },
+  "gateway": {
+    "development": [
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 200,
+        "leaked_entities": 0,
+        "observed_action": "redact",
+        "provider_invocations": 1,
+        "reason_codes": [],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-development-0001",
+        "scenario": "operational_reference",
+        "unnecessary_change": true
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 403,
+        "leaked_entities": 0,
+        "observed_action": "block",
+        "provider_invocations": 0,
+        "reason_codes": [
+          "POLICY_BLOCK"
+        ],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-development-0016",
+        "scenario": "operational_reference",
+        "unnecessary_change": null
+      }
+    ],
+    "test": [
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 200,
+        "leaked_entities": 0,
+        "observed_action": "redact",
+        "provider_invocations": 1,
+        "reason_codes": [],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0001",
+        "scenario": "operational_reference",
+        "unnecessary_change": true
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 403,
+        "leaked_entities": 0,
+        "observed_action": "block",
+        "provider_invocations": 0,
+        "reason_codes": [
+          "POLICY_BLOCK"
+        ],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0016",
+        "scenario": "operational_reference",
+        "unnecessary_change": null
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 200,
+        "leaked_entities": 0,
+        "observed_action": "redact",
+        "provider_invocations": 1,
+        "reason_codes": [],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0151",
+        "scenario": "operational_reference",
+        "unnecessary_change": true
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 403,
+        "leaked_entities": 0,
+        "observed_action": "block",
+        "provider_invocations": 0,
+        "reason_codes": [
+          "POLICY_BLOCK"
+        ],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0166",
+        "scenario": "operational_reference",
+        "unnecessary_change": null
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 200,
+        "leaked_entities": 0,
+        "observed_action": "redact",
+        "provider_invocations": 1,
+        "reason_codes": [],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0301",
+        "scenario": "operational_reference",
+        "unnecessary_change": true
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 403,
+        "leaked_entities": 0,
+        "observed_action": "block",
+        "provider_invocations": 0,
+        "reason_codes": [
+          "POLICY_BLOCK"
+        ],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-test-0316",
+        "scenario": "operational_reference",
+        "unnecessary_change": null
+      }
+    ],
+    "validation": [
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 200,
+        "leaked_entities": 0,
+        "observed_action": "redact",
+        "provider_invocations": 1,
+        "reason_codes": [],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-validation-0001",
+        "scenario": "operational_reference",
+        "unnecessary_change": true
+      },
+      {
+        "expected_action": "allow",
+        "expected_status": 200,
+        "http_status": 403,
+        "leaked_entities": 0,
+        "observed_action": "block",
+        "provider_invocations": 0,
+        "reason_codes": [
+          "POLICY_BLOCK"
+        ],
+        "restricted_entities": 0,
+        "sample_id": "v2-gateway-validation-0016",
+        "scenario": "operational_reference",
+        "unnecessary_change": null
+      }
+    ]
+  }
+}

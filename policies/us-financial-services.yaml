@@ -1,0 +1,25 @@
+policy_id: us-financial-services
+version: "1.1"
+destination: external_llm
+default_action: allow
+enabled_recognizers:
+  - US_SSN
+  - US_ITIN
+  - CREDIT_CARD
+  - US_PHONE
+  - EMAIL
+  - ABA_ROUTING
+  - BANK_ACCOUNT
+  - API_KEY
+entities:
+  US_SSN: {action: block, min_confidence: 0.70, suspicious_action: block}
+  US_ITIN: {action: block, min_confidence: 0.70, suspicious_action: block}
+  CREDIT_CARD: {action: redact, min_confidence: 0.80, suspicious_action: redact}
+  US_PHONE: {action: redact, min_confidence: 0.80}
+  EMAIL: {action: replace, min_confidence: 0.85}
+  ABA_ROUTING: {action: redact, min_confidence: 0.85, suspicious_action: redact}
+  BANK_ACCOUNT: {action: redact, min_confidence: 0.80, suspicious_action: redact}
+  API_KEY: {action: block, min_confidence: 0.70, suspicious_action: block}
+security:
+  fail_closed: true
+  store_raw_prompts: false

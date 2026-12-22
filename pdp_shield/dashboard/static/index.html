@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>PDP Shield | Local privacy console</title>
+  <link rel="icon" href="/dashboard/assets/shield.png" type="image/png">
+  <link rel="stylesheet" href="/dashboard/assets/style.css">
+  <script src="/dashboard/assets/app.js" type="module"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="shell">
+    <aside class="rail">
+      <div class="brand">
+        <span class="shield" aria-hidden="true"></span>
+        <div><strong>PDP Shield</strong><span>Research preview</span></div>
+      </div>
+      <nav aria-label="Dashboard views">
+        <a href="#playground" data-view="playground" aria-current="page"><span class="nav-mark" aria-hidden="true"></span>Privacy Playground</a>
+        <a href="#evaluation" data-view="evaluation"><span class="nav-mark" aria-hidden="true"></span>Evaluation Lab</a>
+        <a href="#policy" data-view="policy"><span class="nav-mark" aria-hidden="true"></span>Policy Explorer</a>
+        <a href="#audit" data-view="audit"><span class="nav-mark" aria-hidden="true"></span>Audit Trail</a>
+        <a href="#controls" data-view="controls"><span class="nav-mark" aria-hidden="true"></span>Regulatory Mapping</a>
+      </nav>
+      <div class="rail-foot">
+        <span>Release status</span>
+        <strong class="readiness"><span aria-hidden="true"></span>Not ready</strong>
+        <small>Gateway engine 1.1.0rc2</small>
+      </div>
+    </aside>
+
+    <main id="content" tabindex="-1">
+      <header class="topbar">
+        <span class="top-label">Local privacy console</span>
+        <div class="session">
+          <span id="session-status" class="session-status" role="status"><i aria-hidden="true"></i>Disconnected</span>
+          <button type="button" id="session-button" class="button quiet">Connect gateway</button>
+        </div>
+      </header>
+      <div class="workspace">
+        <section id="playground" aria-labelledby="playground-title">
+          <div class="section-head">
+            <h1 id="playground-title">Privacy Playground</h1>
+            <p>Inspect synthetic text and see what the active policy allows, changes, or blocks.</p>
+          </div>
+          <p class="panel-note">Analyze highlights confirmed matches. The active policy may still block or edit identifier-like references when no matches are highlighted.</p>
+          <div class="play-layout">
+            <form id="play-form" autocomplete="off" class="panel editor">
+              <div class="card-head"><h2><label for="prompt">Input text</label></h2><button id="clear" type="button" class="text-button">Clear</button></div>
+              <div class="preset-row" aria-label="Synthetic presets">
+                <button type="button" class="preset" data-example="support" aria-pressed="true">Support email</button>
+                <button type="button" class="preset" data-example="card" aria-pressed="false">Test card</button>
+                <button type="button" class="preset" data-example="ssn" aria-pressed="false">SSN check</button>
+                <button type="button" class="preset" data-example="clean" aria-pressed="false">Clean text</button>
+              </div>
+              <textarea id="prompt" rows="8" required spellcheck="false" autocapitalize="off" autocomplete="off" autocorrect="off" aria-describedby="input-note"></textarea>
+              <div class="editor-footer">
+                <div><span id="input-note">Synthetic data only</span><small id="character-count"></small></div>
+                <button class="button primary" id="run" type="submit">Evaluate text</button>
+              </div>
+            </form>
+            <article class="panel result" aria-labelledby="result-title">
+              <div class="card-head"><h2 id="result-title">Inspected output</h2><span id="decision" class="pill idle">Awaiting evaluation</span></div>
+              <p class="panel-note">Single-text preview with residual and independent egress checks. Chat also checks message boundaries. This preview never calls a provider.</p>
+              <div class="output-wrap"><pre id="output" aria-live="polite" class="is-empty">Evaluate text to see the sanitized result.</pre></div>
+              <dl class="result-meta">
+                <div><dt>Active policy</dt><dd id="active-policy">Connect to view</dd></div>
+                <div><dt id="latency-label">Detection time</dt><dd id="latency">—</dd></div>
+              </dl>
+              <p id="run-status" class="notice" role="status" hidden></p>
+              <div id="reason-codes" class="code-list" aria-label="Decision reason codes"></div>
+            </article>
+          </div>
+          <article class="panel findings-panel">
+            <div class="card-head"><h2>Detected entities</h2><span class="pill idle" id="finding-count">Awaiting evaluation</span></div>
+            <pre id="highlights" class="highlights is-empty">Detected spans appear here after evaluation.</pre>
+            <div id="findings-table" class="table-scroll" hidden></div>
+          </article>
+        </section>
+
+        <section id="evaluation" aria-labelledby="evaluation-title" hidden>
+          <div class="section-head"><h1 id="evaluation-title">Evaluation Lab</h1><p>Compare frozen runs on synthetic fixtures. The rc2 security holdout is reported separately.</p></div>
+          <p id="evaluation-status" class="notice" role="status">Connect to view benchmark evidence.</p>
+          <div id="evaluation-content" hidden></div>
+        </section>
+
+        <section id="policy" aria-labelledby="policy-title" hidden>
+          <div class="section-head"><h1 id="policy-title">Policy Explorer</h1><p>Read the rules loaded by the gateway. The active policy is selected on the server.</p></div>
+          <p id="policy-status" class="notice" role="status">Connect to view policy rules.</p>
+          <div class="panel" id="policy-content" hidden>
+            <div class="card-head"><h2>Configured policies</h2><span class="pill idle">Read-only</span></div>
+            <div class="policy-select"><label for="policy-picker">Inspect policy</label><select id="policy-picker"></select></div>
+            <div id="policy-rules"></div>
+          </div>
+        </section>
+
+        <section id="audit" aria-labelledby="audit-title" hidden>
+          <div class="section-head head-with-action">
+            <div><h1 id="audit-title">Audit Trail</h1><p>Review recent decision metadata and mock-provider invocation status.</p></div>
+            <button id="refresh-audit" type="button" class="button quiet">Refresh events</button>
+          </div>
+          <article class="panel">
+            <div class="card-head"><h2>Recent events</h2><span class="pill idle" id="audit-count">—</span></div>
+            <p id="audit-status" class="notice inset" role="status">Connect to view audit events.</p>
+            <div class="table-scroll" id="audit-table" hidden></div>
+          </article>
+        </section>
+
+        <section id="controls" aria-labelledby="controls-title" hidden>
+          <div class="section-head"><h1 id="controls-title">Regulatory Control Mapping</h1><p>Technical coverage for selected California privacy and financial safeguards. Applicability requires a separate assessment.</p></div>
+          <article class="panel">
+            <div class="card-head"><h2>Control coverage</h2></div>
+            <div class="table-scroll">
+              <table class="controls-table">
+                <thead><tr><th scope="col">Reference</th><th scope="col">Coverage</th><th scope="col">Implementation and limits</th><th scope="col">Official source</th></tr></thead>
+                <tbody>
+                  <tr><th scope="row">Local prompt handling</th><td><span class="pill allow">Implemented</span></td><td>Server-selected rules redact, replace, or block detected identifiers. This is a local project control.</td><td>Project control</td></tr>
+                  <tr><th scope="row">CCPA/CPRA · Proportionate handling</th><td><span class="pill review">Partial support</span></td><td>Cal. Civ. Code § 1798.100(c). Removing detected values can limit outbound exposure. Necessity and proportionality still require organizational review.</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&amp;sectionNum=1798.100." target="_blank" rel="noreferrer">California Civil Code</a></td></tr>
+                  <tr><th scope="row">CCPA/CPRA · Collection notice</th><td><span class="pill idle">Out of scope</span></td><td>Cal. Civ. Code § 1798.100(a). Businesses remain responsible for applicable notices at collection.</td><td><a href="https://leginfo.legislature.ca.gov/faces/codes_displaySection.xhtml?lawCode=CIV&amp;sectionNum=1798.100." target="_blank" rel="noreferrer">California Civil Code</a></td></tr>
+                  <tr><th scope="row">GLBA · Input-side disclosure controls</th><td><span class="pill review">Partial support</span></td><td>16 CFR § 314.4(c). Authenticated text inspection and metadata-only audit events demonstrate the local input control. Audit integrity, access governance, and organizational risk assessment remain separate.</td><td><a href="https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-314/section-314.4" target="_blank" rel="noreferrer">FTC Safeguards Rule</a></td></tr>
+                  <tr><th scope="row">GLBA · Service-provider oversight</th><td><span class="pill idle">Out of scope</span></td><td>16 CFR § 314.4(f). Provider selection, contracts, oversight, and reassessment require an organizational process.</td><td><a href="https://www.ftc.gov/business-guidance/resources/ftc-safeguards-rule-what-your-business-needs-know" target="_blank" rel="noreferrer">FTC guidance</a></td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="panel-note">Coverage describes this research preview. PDP Shield carries no regulatory certification.</p>
+          </article>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <dialog id="connect-dialog" aria-labelledby="connect-title">
+    <form id="connect-form" autocomplete="off">
+      <h2 id="connect-title">Connect the local gateway</h2>
+      <p>Use the bearer token from your startup terminal. Closing or reloading the page clears this session.</p>
+      <label for="token">Gateway token</label>
+      <input id="token" type="password" maxlength="256" required autocomplete="off" spellcheck="false" autofocus>
+      <p id="connect-status" class="notice" role="status" hidden></p>
+      <div class="dialog-actions">
+        <button type="button" class="button quiet" id="connect-cancel">Cancel</button>
+        <button type="submit" class="button primary" id="connect-submit">Connect</button>
+      </div>
+    </form>
+  </dialog>
+</body>
+</html>

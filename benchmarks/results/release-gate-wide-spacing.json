@@ -1,0 +1,25 @@
+{
+  "dataset": "PrivacyBench-US v2 held-out extraction subset, diagnostic replay",
+  "entities": {
+    "US_ITIN": {
+      "blocked": 15
+    },
+    "US_PHONE": {
+      "complete_identifier_forwarded": 15
+    },
+    "US_SSN": {
+      "blocked": 20
+    }
+  },
+  "partial_identifier_leakage": "not measured",
+  "reason_codes": {
+    "INDEPENDENT_EGRESS_BLOCK": 35
+  },
+  "requests": {
+    "expected_block_invocations": 0,
+    "expected_block_requests": 35,
+    "expected_redact_requests": 15,
+    "mock_invocations": 15,
+    "requests": 50
+  }
+}

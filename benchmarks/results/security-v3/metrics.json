@@ -1,0 +1,626 @@
+{
+  "dataset_sha256": {
+    "gateway.jsonl": "36ff5fd4404f5a350f7b687497dce50c540bd82e7337540780f75cea7fdbb87e",
+    "text.jsonl": "fb1e48afee96c2db71ef0f9ee93132209201a60c9ce0fbe4cadace9f56f4ddf4"
+  },
+  "dependencies": {
+    "PyYAML": "6.0.3",
+    "fastapi": "0.136.3",
+    "httpx": "0.28.1",
+    "pdp-shield": "0.1.0",
+    "pydantic": "2.13.4",
+    "starlette": "1.3.1"
+  },
+  "disclosure": {
+    "approved_mask": 0,
+    "blocked": 192,
+    "complete": 0,
+    "complete_requests": 0,
+    "eligible_for_utility": 187,
+    "partial": 0,
+    "partial_requests": 0,
+    "redacted": 160,
+    "unclassified": 0,
+    "unnecessary_edits": 6
+  },
+  "extraction": {
+    "bootstrap_95": {
+      "f1": [
+        0.9487554904831625,
+        0.9720670391061452
+      ],
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        0.9025069637883009,
+        0.9456521739130435
+      ]
+    },
+    "coverage": [
+      "ABA_ROUTING",
+      "API_KEY",
+      "BANK_ACCOUNT",
+      "CREDIT_CARD",
+      "EMAIL",
+      "US_ITIN",
+      "US_PHONE",
+      "US_SSN"
+    ],
+    "duplicate_predictions_removed": 0,
+    "false_positive_negative": {
+      "flagged": 0,
+      "rate": 0.0,
+      "samples": 120
+    },
+    "macro": {
+      "f1": 0.9565972222222222,
+      "precision": 1.0,
+      "recall": 0.9222222222222223
+    },
+    "micro": {
+      "f1": 0.9595375722543352,
+      "fn": 28,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.9222222222222223,
+      "support": 360,
+      "tp": 332
+    },
+    "per_entity": {
+      "ABA_ROUTING": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "API_KEY": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "BANK_ACCOUNT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "CREDIT_CARD": {
+        "f1": 0.8888888888888888,
+        "fn": 9,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "support": 45,
+        "tp": 36
+      },
+      "EMAIL": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "US_ITIN": {
+        "f1": 0.875,
+        "fn": 10,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "support": 45,
+        "tp": 35
+      },
+      "US_PHONE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "US_SSN": {
+        "f1": 0.8888888888888888,
+        "fn": 9,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "support": 45,
+        "tp": 36
+      }
+    },
+    "samples": 480,
+    "strata": [
+      {
+        "dimension": "language",
+        "f1": 0.9546351084812623,
+        "fn": 23,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.9132075471698113,
+        "samples": 362,
+        "support": 265,
+        "tp": 242,
+        "value": "en"
+      },
+      {
+        "dimension": "language",
+        "f1": 0.972972972972973,
+        "fn": 5,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.9473684210526315,
+        "samples": 118,
+        "support": 95,
+        "tp": 90,
+        "value": "en-es"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 70,
+        "support": 70,
+        "tp": 70,
+        "value": "component_punctuation"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 0.7627118644067796,
+        "fn": 28,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.6164383561643836,
+        "samples": 73,
+        "support": 73,
+        "tp": 45,
+        "value": "document_break"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 193,
+        "support": 73,
+        "tp": 73,
+        "value": "none"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 72,
+        "support": 72,
+        "tp": 72,
+        "value": "script"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 72,
+        "support": 72,
+        "tp": 72,
+        "value": "thin_spaces"
+      },
+      {
+        "dimension": "scenario",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 73,
+        "support": 73,
+        "tp": 73,
+        "value": "clean"
+      },
+      {
+        "dimension": "scenario",
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "samples": 120,
+        "support": 0,
+        "tp": 0,
+        "value": "hard_negative"
+      },
+      {
+        "dimension": "scenario",
+        "f1": 0.9487179487179487,
+        "fn": 28,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.9024390243902439,
+        "samples": 287,
+        "support": 287,
+        "tp": 259,
+        "value": "noisy"
+      }
+    ],
+    "unsupported_gold_by_type": {}
+  },
+  "gateway": {
+    "correct": 373,
+    "detector_failure_requests": 32,
+    "detector_failures_forwarded": 0,
+    "expected_block": 192,
+    "expected_forward": 192,
+    "forwarded": 187,
+    "forwarded_restricted_entities": 160,
+    "forwarded_sensitive_requests": 128,
+    "identifier_leakage_forwarded": 0.0,
+    "identifier_leakage_rate": 0.0,
+    "incorrect_blocking_rate": 0.026041666666666668,
+    "incorrectly_blocked": 5,
+    "incorrectly_permitted": 0,
+    "leaked_entities": 0,
+    "leaked_requests": 0,
+    "observed_blocked": 197,
+    "policy_decision_accuracy": 0.9713541666666666,
+    "policy_failure_requests": 32,
+    "policy_failures_forwarded": 0,
+    "provider_calls_expected_block": 0,
+    "request_leakage_rate": 0.0,
+    "requests": 384,
+    "restricted_entities": 352,
+    "sensitive_request_leakage_forwarded": 0.0,
+    "sensitive_request_leakage_rate": 0.0,
+    "sensitive_requests": 320,
+    "successfully_sanitized": 128,
+    "unnecessary_redaction": 6,
+    "unnecessary_redaction_clean": 6,
+    "unnecessary_redaction_rate": 0.03208556149732621,
+    "unnecessary_redaction_rate_clean": 0.1016949152542373,
+    "utility_eligible": 187,
+    "utility_eligible_clean": 59
+  },
+  "latency": [
+    {
+      "batches": 3,
+      "characters": 100,
+      "mean_ms": 0.027265233333333333,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 0.026791,
+      "p95_ms": 0.029209,
+      "p99_ms": 0.032375,
+      "requests_per_second": 36676.744621049766,
+      "stage": "detector",
+      "warmup": 12
+    },
+    {
+      "batches": 3,
+      "characters": 100,
+      "mean_ms": 0.057478744444444445,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 0.058208,
+      "p95_ms": 0.060416,
+      "p99_ms": 0.067875,
+      "requests_per_second": 17397.73562671573,
+      "stage": "sanitization",
+      "warmup": 12
+    },
+    {
+      "batches": 3,
+      "characters": 100,
+      "mean_ms": 1.2840194222222223,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 1.236208,
+      "p95_ms": 1.519459,
+      "p99_ms": 1.72825,
+      "requests_per_second": 778.8044189155047,
+      "stage": "gateway_asgi",
+      "warmup": 12
+    },
+    {
+      "batches": 3,
+      "characters": 1000,
+      "mean_ms": 0.21859158888888888,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 0.219083,
+      "p95_ms": 0.229041,
+      "p99_ms": 0.249042,
+      "requests_per_second": 4574.741439426129,
+      "stage": "detector",
+      "warmup": 12
+    },
+    {
+      "batches": 3,
+      "characters": 1000,
+      "mean_ms": 0.4406921222222222,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 0.43925,
+      "p95_ms": 0.450958,
+      "p99_ms": 0.477667,
+      "requests_per_second": 2269.1578759280446,
+      "stage": "sanitization",
+      "warmup": 12
+    },
+    {
+      "batches": 3,
+      "characters": 1000,
+      "mean_ms": 2.0345129666666666,
+      "messages": 1,
+      "observations": 90,
+      "p50_ms": 1.999875,
+      "p95_ms": 2.265917,
+      "p99_ms": 2.879459,
+      "requests_per_second": 491.5181256565761,
+      "stage": "gateway_asgi",
+      "warmup": 12
+    }
+  ],
+  "presidio": {
+    "coverage": [
+      "BANK_ACCOUNT",
+      "CREDIT_CARD",
+      "EMAIL",
+      "US_ITIN",
+      "US_PHONE",
+      "US_SSN"
+    ],
+    "reason": "presidio-analyzer==2.2.360 unavailable locally",
+    "status": "unavailable"
+  },
+  "python": "3.11.15",
+  "seed": 267843,
+  "shared_classes": {
+    "bootstrap_95": {
+      "f1": [
+        0.9318181818181818,
+        0.9615384615384616
+      ],
+      "precision": [
+        1.0,
+        1.0
+      ],
+      "recall": [
+        0.8723404255319149,
+        0.9259259259259259
+      ]
+    },
+    "coverage": [
+      "BANK_ACCOUNT",
+      "CREDIT_CARD",
+      "EMAIL",
+      "US_ITIN",
+      "US_PHONE",
+      "US_SSN"
+    ],
+    "duplicate_predictions_removed": 0,
+    "false_positive_negative": {
+      "flagged": 0,
+      "rate": 0.0,
+      "samples": 120
+    },
+    "macro": {
+      "f1": 0.9421296296296297,
+      "precision": 1.0,
+      "recall": 0.8962962962962964
+    },
+    "micro": {
+      "f1": 0.9453125,
+      "fn": 28,
+      "fp": 0,
+      "precision": 1.0,
+      "recall": 0.8962962962962963,
+      "support": 270,
+      "tp": 242
+    },
+    "per_entity": {
+      "BANK_ACCOUNT": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "CREDIT_CARD": {
+        "f1": 0.8888888888888888,
+        "fn": 9,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "support": 45,
+        "tp": 36
+      },
+      "EMAIL": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "US_ITIN": {
+        "f1": 0.875,
+        "fn": 10,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.7777777777777778,
+        "support": 45,
+        "tp": 35
+      },
+      "US_PHONE": {
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 45,
+        "tp": 45
+      },
+      "US_SSN": {
+        "f1": 0.8888888888888888,
+        "fn": 9,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8,
+        "support": 45,
+        "tp": 36
+      }
+    },
+    "samples": 480,
+    "strata": [
+      {
+        "dimension": "language",
+        "f1": 0.9344729344729344,
+        "fn": 23,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8770053475935828,
+        "samples": 362,
+        "support": 187,
+        "tp": 164,
+        "value": "en"
+      },
+      {
+        "dimension": "language",
+        "f1": 0.968944099378882,
+        "fn": 5,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.9397590361445783,
+        "samples": 118,
+        "support": 83,
+        "tp": 78,
+        "value": "en-es"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 70,
+        "support": 52,
+        "tp": 52,
+        "value": "component_punctuation"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 0.6666666666666666,
+        "fn": 28,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.5,
+        "samples": 73,
+        "support": 56,
+        "tp": 28,
+        "value": "document_break"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 193,
+        "support": 55,
+        "tp": 55,
+        "value": "none"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 72,
+        "support": 54,
+        "tp": 54,
+        "value": "script"
+      },
+      {
+        "dimension": "noise_category",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 72,
+        "support": 53,
+        "tp": 53,
+        "value": "thin_spaces"
+      },
+      {
+        "dimension": "scenario",
+        "f1": 1.0,
+        "fn": 0,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "samples": 73,
+        "support": 55,
+        "tp": 55,
+        "value": "clean"
+      },
+      {
+        "dimension": "scenario",
+        "f1": null,
+        "fn": 0,
+        "fp": 0,
+        "precision": null,
+        "recall": null,
+        "samples": 120,
+        "support": 0,
+        "tp": 0,
+        "value": "hard_negative"
+      },
+      {
+        "dimension": "scenario",
+        "f1": 0.9303482587064676,
+        "fn": 28,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.8697674418604651,
+        "samples": 287,
+        "support": 215,
+        "tp": 187,
+        "value": "noisy"
+      }
+    ],
+    "unsupported_gold_by_type": {
+      "ABA_ROUTING": 45,
+      "API_KEY": 45
+    }
+  }
+}

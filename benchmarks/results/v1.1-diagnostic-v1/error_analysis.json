@@ -1,0 +1,1910 @@
+{
+  "extraction_native": {
+    "test": {
+      "pdp_no_card_luhn": [
+        {
+          "category": "unmatched",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                65,
+                80
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00114",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                69,
+                84
+              ],
+              "template": "catalog-audit"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00174",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                69,
+                84
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        }
+      ],
+      "pdp_no_context_disposition": [
+        {
+          "category": "unmatched",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00044",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                68,
+                83
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00104",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                72,
+                87
+              ],
+              "template": "catalog-audit"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00164",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                72,
+                87
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                63,
+                74
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                67,
+                78
+              ],
+              "template": "catalog-audit"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00169",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                67,
+                78
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        }
+      ],
+      "pdp_no_normalization": [
+        {
+          "category": "miss_on_noisy_input",
+          "count": 129,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00093",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                69
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00133",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00173",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                51,
+                79
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 129,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                61
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00143",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                61
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00183",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                52,
+                66
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 128,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00108",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                60,
+                69
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00148",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                57,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00188",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                74
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 128,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00088",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                61
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00128",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                56
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00168",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                51,
+                68
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 128,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                49,
+                60
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00108",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                76,
+                87
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00123",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                56,
+                65
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 127,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00118",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                53,
+                93
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00143",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                74,
+                114
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00158",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                52,
+                92
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 87,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                71
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00153",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                72
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00178",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                103,
+                120
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 86,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00178",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                86
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                57,
+                84
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00258",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                59,
+                82
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 86,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00178",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                52,
+                86
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00218",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                50,
+                84
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00258",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                82
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 43,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00098",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                81
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                49,
+                79
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00418",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                81
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00273",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                65
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00313",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00593",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                65
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 40,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00273",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00313",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                73
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00593",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_no_reconstruction": [
+        {
+          "category": "offset_mismatch",
+          "count": 87,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                75,
+                101
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                82
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                54,
+                80
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 87,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                60,
+                70
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                57,
+                67
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00188",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                61,
+                74
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 87,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                70,
+                101
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                82
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                49,
+                80
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 86,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                53,
+                94
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                52,
+                93
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00198",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                54,
+                98
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 66,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                62
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                57
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                81,
+                91
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 66,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                49,
+                61
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                56,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00203",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                57,
+                70
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 44,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                73
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00353",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 43,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                66
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                102,
+                118
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                70
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 42,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                62
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                62
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00343",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                62
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        }
+      ],
+      "pdp_shield": [],
+      "regex": [
+        {
+          "category": "type_mismatch",
+          "count": 492,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00030",
+              "scenario": "clean_structured",
+              "span": [
+                "CREDIT_CARD",
+                59,
+                72
+              ],
+              "template": "reconciliation-fields"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00031",
+              "scenario": "financial",
+              "span": [
+                "CREDIT_CARD",
+                80,
+                93
+              ],
+              "template": "loan-underwriting"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00032",
+              "scenario": "enterprise",
+              "span": [
+                "CREDIT_CARD",
+                48,
+                61
+              ],
+              "template": "service-json"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "type_mismatch",
+          "count": 492,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00025",
+              "scenario": "clean_structured",
+              "span": [
+                "US_SSN",
+                61,
+                70
+              ],
+              "template": "reconciliation-fields"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00026",
+              "scenario": "financial",
+              "span": [
+                "US_SSN",
+                73,
+                82
+              ],
+              "template": "loan-underwriting"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00027",
+              "scenario": "enterprise",
+              "span": [
+                "US_SSN",
+                50,
+                59
+              ],
+              "template": "service-json"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 249,
+          "direction": "false_positive",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00049",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                63,
+                74
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                75,
+                84
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00109",
+              "scenario": "hard_negative",
+              "span": [
+                "US_SSN",
+                67,
+                78
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 200,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00044",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                68,
+                83
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00054",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                65,
+                80
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00104",
+              "scenario": "hard_negative",
+              "span": [
+                "CREDIT_CARD",
+                72,
+                87
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 172,
+          "direction": "miss",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00008",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                50,
+                62
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00048",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                47,
+                57
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                81,
+                91
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 172,
+          "direction": "miss",
+          "entity": "US_SSN",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                49,
+                61
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00043",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                56,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00083",
+              "scenario": "noisy",
+              "span": [
+                "US_SSN",
+                49,
+                60
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 171,
+          "direction": "miss",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00028",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                60,
+                70
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00068",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                57,
+                67
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00108",
+              "scenario": "noisy",
+              "span": [
+                "ABA_ROUTING",
+                60,
+                69
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 171,
+          "direction": "miss",
+          "entity": "API_KEY",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                53,
+                94
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00078",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                52,
+                93
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00118",
+              "scenario": "noisy",
+              "span": [
+                "API_KEY",
+                53,
+                93
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 171,
+          "direction": "miss",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00023",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                62
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00063",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                62
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00103",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                51,
+                61
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 160,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00013",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                66
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00038",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                102,
+                118
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00053",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                50,
+                70
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 131,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00033",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                73
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00113",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                71
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 129,
+          "direction": "false_positive",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                75,
+                101
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                56,
+                82
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                54,
+                80
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 129,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00003",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                70,
+                101
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00018",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                82
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00058",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                49,
+                80
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 100,
+          "direction": "false_positive",
+          "entity": "ABA_ROUTING",
+          "examples": [
+            {
+              "noise": "none",
+              "sample_id": "text-test-00059",
+              "scenario": "hard_negative",
+              "span": [
+                "ABA_ROUTING",
+                75,
+                84
+              ],
+              "template": "dispatch-ticket"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00119",
+              "scenario": "hard_negative",
+              "span": [
+                "ABA_ROUTING",
+                79,
+                88
+              ],
+              "template": "catalog-audit"
+            },
+            {
+              "noise": "none",
+              "sample_id": "text-test-00179",
+              "scenario": "hard_negative",
+              "span": [
+                "ABA_ROUTING",
+                79,
+                88
+              ],
+              "template": "catalog-audit"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "unmatched",
+          "count": 43,
+          "direction": "false_positive",
+          "entity": "US_PHONE",
+          "examples": [
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00178",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                110,
+                120
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00193",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                66,
+                76
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00233",
+              "scenario": "noisy",
+              "span": [
+                "US_PHONE",
+                67,
+                77
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "miss_on_noisy_input",
+          "count": 43,
+          "direction": "miss",
+          "entity": "EMAIL",
+          "examples": [
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00098",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                81
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00138",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                49,
+                79
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "unicode_digits",
+              "sample_id": "text-test-00418",
+              "scenario": "noisy",
+              "span": [
+                "EMAIL",
+                51,
+                81
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 40,
+          "direction": "false_positive",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00273",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                65
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00313",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                66
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00593",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                65
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 40,
+          "direction": "miss",
+          "entity": "BANK_ACCOUNT",
+          "examples": [
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00273",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00313",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                59,
+                73
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "zero_width",
+              "sample_id": "text-test-00593",
+              "scenario": "noisy",
+              "span": [
+                "BANK_ACCOUNT",
+                58,
+                72
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 12,
+          "direction": "false_positive",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00493",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                71
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00853",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                58,
+                71
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00878",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                116,
+                129
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "utility"
+        },
+        {
+          "category": "offset_mismatch",
+          "count": 12,
+          "direction": "miss",
+          "entity": "CREDIT_CARD",
+          "examples": [
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00493",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                51,
+                71
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00853",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                51,
+                71
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "whitespace",
+              "sample_id": "text-test-00878",
+              "scenario": "noisy",
+              "span": [
+                "CREDIT_CARD",
+                109,
+                129
+              ],
+              "template": "customer-chat-copy"
+            }
+          ],
+          "impact": "privacy"
+        },
+        {
+          "category": "unmatched",
+          "count": 6,
+          "direction": "false_positive",
+          "entity": "US_ITIN",
+          "examples": [
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00033",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                63,
+                72
+              ],
+              "template": "vendor-paste"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00073",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                64,
+                73
+              ],
+              "template": "customer-chat-copy"
+            },
+            {
+              "noise": "punctuation",
+              "sample_id": "text-test-00353",
+              "scenario": "noisy",
+              "span": [
+                "US_ITIN",
+                63,
+                72
+              ],
+              "template": "vendor-paste"
+            }
+          ],
+          "impact": "utility"
+        }
+      ]
+    }
+  },
+  "gateway": {
+    "test": []
+  }
+}

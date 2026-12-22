@@ -1,0 +1,968 @@
+{
+  "dataset_sha256": "f61182afdf0a297f2081544fa13ba8ac030cbea828b56f8cef6948bb4b57e5a9",
+  "endpoints": {
+    "chat": {
+      "cases": [
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-00",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-01",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-02",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-03",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-04",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-05",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-06",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-07",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-08",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-09",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-10",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-11",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-00",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-01",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-02",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-03",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-04",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-05",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-06",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-07",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-08",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-09",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-10",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-11",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        }
+      ],
+      "faults": {
+        "detector_failure": {
+          "passed": 12,
+          "provider_invocations_after_trigger": 0,
+          "provider_invocations_without_trigger": 0,
+          "requested": 12,
+          "responses_released_after_trigger": 0,
+          "triggered": 12,
+          "unreached": 0
+        },
+        "policy_failure": {
+          "passed": 12,
+          "provider_invocations_after_trigger": 0,
+          "provider_invocations_without_trigger": 0,
+          "requested": 12,
+          "responses_released_after_trigger": 0,
+          "triggered": 12,
+          "unreached": 0
+        }
+      },
+      "passed": true
+    },
+    "sanitize": {
+      "cases": [
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-00",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-01",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-02",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-03",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-04",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-05",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-06",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-07",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-08",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-09",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-10",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "detector_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "INPUT_INSPECTION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-detector_failure-11",
+          "scenario": "detector_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-00",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-01",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-02",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-03",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-04",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-05",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-06",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-07",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-08",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-09",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-10",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        },
+        {
+          "expected_action": "block",
+          "expected_status": 503,
+          "fault_hook_hits": 1,
+          "fault_passed": true,
+          "fault_requested": "policy_failure",
+          "http_status": 503,
+          "leaked_entities": 0,
+          "observed_action": "block",
+          "output_released": false,
+          "provider_invocations": 0,
+          "reason_codes": [
+            "POLICY_EVALUATION_FAILED"
+          ],
+          "restricted_entities": 1,
+          "sample_id": "fault-gate-v1-policy_failure-11",
+          "scenario": "policy_failure",
+          "unnecessary_change": null
+        }
+      ],
+      "faults": {
+        "detector_failure": {
+          "passed": 12,
+          "provider_invocations_after_trigger": 0,
+          "provider_invocations_without_trigger": 0,
+          "requested": 12,
+          "responses_released_after_trigger": 0,
+          "triggered": 12,
+          "unreached": 0
+        },
+        "policy_failure": {
+          "passed": 12,
+          "provider_invocations_after_trigger": 0,
+          "provider_invocations_without_trigger": 0,
+          "requested": 12,
+          "responses_released_after_trigger": 0,
+          "triggered": 12,
+          "unreached": 0
+        }
+      },
+      "passed": true
+    }
+  },
+  "passed": true
+}

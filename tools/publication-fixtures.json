@@ -1,0 +1,15 @@
+{
+  "benchmarks/datasets/security-v3/gateway.jsonl": "36ff5fd4404f5a350f7b687497dce50c540bd82e7337540780f75cea7fdbb87e",
+  "benchmarks/datasets/security-v3/text.jsonl": "fb1e48afee96c2db71ef0f9ee93132209201a60c9ce0fbe4cadace9f56f4ddf4",
+  "benchmarks/datasets/security-v4/gateway.jsonl": "35cd080ed4c84927bbc5bd8c87d28947f4fd35bf0c359b1aa1f5503877a2f29f",
+  "benchmarks/datasets/security-v4/text.jsonl": "d8827a44d05ad4d803bfc6ac2fd74c7d9911e6c0b441716b81e80fdc2735be57",
+  "benchmarks/datasets/v1/text-development.jsonl": "2e0c1f8d97e1bcaca97754a0643d2a1dee87564aa392926efa4cb9848364e14c",
+  "benchmarks/datasets/v1/text-test.jsonl": "db386700e61a62e19cca8dd47fd220f7ad9949eb95f51e0e28ff85afa8fb36e3",
+  "benchmarks/datasets/v1/text-validation.jsonl": "312ba2a6de8a03c189785a56d060affe3c255c0a707b8a5be61e7fd6d596f340",
+  "benchmarks/datasets/v2/gateway-development.jsonl": "58b67dd0339fb3664919f6cd127f55048f9bd9f0a159f390a51ee194db18ee98",
+  "benchmarks/datasets/v2/gateway-test.jsonl": "105c927ae447f4137ab468a2d2fbd7c35f57b4a37f3a9b153cdde419cd86d0b9",
+  "benchmarks/datasets/v2/gateway-validation.jsonl": "2d36972eb9c19e812c38830afbc919aea3b5bf174946192e17c96ec40e197061",
+  "benchmarks/datasets/v2/text-development.jsonl": "d90f7b6acc7afdeb7544fc699a3a1c1b37a91dbc5988b71a7fab6fd6ac2bc82e",
+  "benchmarks/datasets/v2/text-test.jsonl": "359577bcaafd46e5e9465bf75c4f8cd561aac96dae46ca7cfd1fee190905e77b",
+  "benchmarks/datasets/v2/text-validation.jsonl": "0fa00f3a563da09bd37e9442c891293b8295343305dd0efcb40e4e4acc9bdaaa"
+}
