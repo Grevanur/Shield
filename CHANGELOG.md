@@ -10,6 +10,10 @@
   publication check against exact Git index blobs.
 - Clarified the confirmed-finding and enforcement distinction. Detector and
   policy behavior remain as evaluated in rc3.
+- Passed hosted Python 3.11/3.12 verification and the Docker smoke check.
+- Corrected the checkout dashboard version label and recorded interactive
+  verification; added separately preserved measured Presidio comparison
+  artifacts without changing historical benchmarks.
 
 ## 1.1.0rc3 · independent re-audit candidate
 

@@ -7,9 +7,11 @@ a mock provider. Use synthetic data for evaluation.
 
 The rc1 diagnostic found 15 synthetic phone values that reached the mock.
 rc2 redacted all 15 in regression and recorded no complete or attributable
-partial leaks in a fresh 384-request mock holdout. Official installation,
-CI, and container verification remain open.
-[Release security assessment](docs/SECURITY_HOLDOUT_V3.md)
+partial leaks in a fresh 384-request mock holdout. These are historical rc2
+results. The rc4 candidate subsequently passed its targeted independent audit
+and hosted verification on Python 3.11 and 3.12, including the Docker smoke
+test. See the [latest verification and limitations](docs/RELEASE_VERIFICATION.md)
+and [historical rc2 assessment](docs/SECURITY_HOLDOUT_V3.md).
 
 ## Architecture
 
@@ -44,8 +46,7 @@ provider invocation status. [Architecture and operation](docs/GATEWAY.md)
 
 ## Quick start
 
-Use Python 3.11 or 3.12. The 3.11 local environment was verified. The 3.12
-CI matrix is configured and pending execution.
+Use Python 3.11 or 3.12. Both versions passed the hosted verification matrix.
 
 ```bash
 python3.11 -m venv .venv
@@ -88,7 +89,8 @@ local `/openapi.json`. Transport and policy configuration are documented in
 
 From the repository checkout, reuse the gateway virtual environment and
 start the optional dashboard factory on loopback. It uses the rc4
-engine with the reference policies. The release status remains **NOT READY**.
+engine with the reference policies. It is a synthetic-data research preview,
+not a production deployment.
 
 ```bash
 # Run from the repository checkout.
@@ -176,6 +178,13 @@ reasoning behind the fixes are archived.
 
 [rc4 evidence, reproduction, and auditor handoff](RELEASE_REMEDIATION_RC4.md)
 
+On the frozen v4 synthetic holdout, the measured six-class comparison used
+360 annotated identifiers across 552 text records. Frozen rc3 achieved
+100% exact-span F1 (360 TP, 0 FP, 0 FN), versus 31.37% for the configured
+Presidio 2.2.360 adapter (96 TP, 156 FP, 264 FN). The comparison is confined
+to shared entity coverage and the pinned configuration; it is not a claim
+of universal superiority. [Measured results and provenance](docs/RELEASE_VERIFICATION.md#measured-presidio-comparison).
+
 Benchmark runs require new scratch outputs. The v1/v1.1 and v4 comparisons
 load verified archived source. Analyze highlights confirmed findings. The
 active policy may block or edit identifier-like references even when a preview
@@ -191,6 +200,7 @@ remain with the operator.
 [Regulatory control mapping](docs/COMPLIANCE_MAPPING.md) ·
 [Limitations](LIMITATIONS.md) · [Security reporting](SECURITY.md)
 
-The next priorities are the remaining extraction and utility errors, and
-verification of dependencies and networking on Python 3.12 and Linux. Material detector changes need a fresh holdout.
+The next priorities are remaining extraction and utility errors, broader
+validation beyond synthetic fixtures, and evaluation of production integration
+risks. Material detector changes need a fresh holdout.
 [Project status](PROJECT_STATUS.md)

@@ -227,3 +227,22 @@ publication files and, after authorization, staged Git blobs for unexpected
 credentials and audit databases. Official installs, Python 3.12 runtime,
 Ruff, Presidio, Docker, browser, and hosted CI remain gated.
 [rc4 remediation and auditor handoff](RELEASE_REMEDIATION_RC4.md)
+
+## rc4 post-audit release verification
+
+The independent rc4 delta audit found no material implementation defect. It
+reproduced all 48 executed detector and policy faults with zero provider calls
+or released responses, and verified protection of 77 historical artifacts and
+two prior reports. The historical v4 2/252 unexpected-forward count remains
+unchanged; neither case exercised the intended policy hook.
+
+Hosted CI passed the Python 3.11 and 3.12 matrices and Docker loopback smoke
+on commit `1f98c20a7c646a01f20b99afdfdd2545be117dda`.
+The checkout dashboard passed a live browser check of all four presets and
+five views. The pinned Presidio comparison was also successfully measured on
+the frozen v4 holdout. No historical benchmark results were overwritten.
+
+[Verification results, measured baseline, and reproduction commands](docs/RELEASE_VERIFICATION.md).
+Research-preview publication remains subject to review of the final staged
+candidate, CI for that exact revision, and owner authorization; the preview
+is not production-certified.

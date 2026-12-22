@@ -59,6 +59,10 @@ benchmarks/output.py
 benchmarks/requirements-presidio.txt
 benchmarks/requirements.txt
 benchmarks/results/fault-gate-v1.json
+benchmarks/results/presidio-v4/rc2/correctness.json
+benchmarks/results/presidio-v4/rc2/provenance.json
+benchmarks/results/presidio-v4/rc3/correctness.json
+benchmarks/results/presidio-v4/rc3/provenance.json
 benchmarks/results/rc2-v2-regression.json
 benchmarks/results/release-gate-wide-spacing.json
 benchmarks/results/security-v3/gateway.jsonl

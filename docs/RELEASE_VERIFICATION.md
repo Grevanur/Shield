@@ -1,7 +1,14 @@
 # Release verification commands
 
-The rc4 implementation report records the checks already executed. The
-following commands require official package access, Python 3.11 and 3.12,
+The rc4 implementation report records the earlier local checks. Hosted
+verification on commit `1f98c20a7c646a01f20b99afdfdd2545be117dda` passed
+all three jobs: Python 3.11, Python 3.12, and Docker.
+[Successful CI run](https://github.com/Grevanur/Shield/actions/runs/51096051385).
+The independent rc4 delta audit found no material implementation defect and
+approved a private CI verification push; that verdict was not a public release
+approval. The final publication revision must pass CI and be authorized by the owner.
+
+The following commands require official package access, Python 3.11 and 3.12,
 a local Docker daemon, and a browser. Run the shell examples from a checkout
 on an authorized developer machine. Use Bash for the brace expansions and
 stop a running smoke server with Ctrl+C.
@@ -46,8 +53,10 @@ node --test tests/dashboard/*.test.mjs
 The installed smoke confirms that gateway packages exclude the dashboard.
 Interactive dashboard verification uses the checkout. Install the optional
 benchmark dependencies through the pinned research/development requirements.
-GitHub Actions exercises the same Python matrix after publication is
-authorized and hosted CI is run.
+Hosted CI exercised locked dependency installation, distribution builds and
+installed smoke tests, Ruff, Python tests, Node dashboard tests, deterministic
+benchmark and fault-gate regressions, and the synthetic demo on both Python versions.
+The Docker build and authenticated loopback smoke also passed.
 
 ## Presidio and the shared coverage comparison
 
@@ -96,6 +105,39 @@ for native, label in PRESIDIO_MAPPING.items():
 PY
 ```
 
+## Measured Presidio comparison
+
+A subsequent local Python 3.11.15 run installed the pinned Presidio 2.2.360,
+spaCy 3.8.7, and English model 3.8.0. The installed Shield distribution was
+1.1.0rc4; the evaluated Shield source snapshots were rc2 and rc3. Both runs
+reported the baseline as measured. The original frozen results are unchanged:
+non-Presidio correctness fields and gateway JSONL matched the archived results.
+
+| Shared six-class extraction metric | Frozen rc2 | Frozen rc3 | Presidio |
+| --- | ---: | ---: | ---: |
+| Precision | 288/288 (100%) | 360/360 (100%) | 96/252 (38.10%) |
+| Recall | 288/360 (80%) | 360/360 (100%) | 96/360 (26.67%) |
+| Exact-span F1 | 88.89% | 100% | 31.37% |
+
+On genuinely modified inputs, rc3 recalled 264/264 shared-class identifiers
+and Presidio recalled 24/264 (9.09%). The scoped comparison covers 552 text
+records, including 72 hard negatives. Presidio flagged 24/72 hard negatives;
+rc3 flagged 0/72. API keys and ABA routing are excluded from the shared track.
+The baseline results depend on the pinned recognizers, threshold, English
+model, synthetic fixtures, and exact-span scorer; no universal performance or
+production-safety claim follows from the comparison.
+
+New evidence is stored separately from the original frozen artifacts:
+
+- [rc2 correctness](../benchmarks/results/presidio-v4/rc2/correctness.json) and
+  [rc2 provenance](../benchmarks/results/presidio-v4/rc2/provenance.json).
+- [rc3 correctness](../benchmarks/results/presidio-v4/rc3/correctness.json) and
+  [rc3 provenance](../benchmarks/results/presidio-v4/rc3/provenance.json).
+
+The duplicated gateway records are not republished because their bytes match
+the existing archived v4 gateway files. The dashboard continues to display the
+original frozen comparisons, in which the baseline was unavailable.
+
 ## Docker and loopback verification
 
 ```bash
@@ -134,27 +176,36 @@ the four presets. Verify the audit table, three separate evidence scopes,
 and the browser Network panel showing same-origin assets only. Open the
 official reference links separately if needed.
 
+Interactive browser verification subsequently exercised all four synthetic
+presets with the expected replace, redact, block, and allow outcomes, and
+displayed the policy rules, evaluation scopes, audit metadata, and regulatory
+mapping. Observed page assets and API requests were same-origin; no captured
+browser console warnings or errors were observed during the test. The version
+label was corrected from rc2 to rc4, the local package metadata was refreshed
+to rc4, and all four presets passed again. This is a scoped manual browser
+check, not a comprehensive browser or security audit.
+
 Before publication, review the authorized staged file manifest and rerun the
-scanner against that exact candidate. [Local findings and CI status](../RELEASE_REMEDIATION_RC4.md)
+scanner against that exact candidate. [Earlier local findings](../RELEASE_REMEDIATION_RC4.md)
 
 
 ## Publication approval and hosted CI
 
-The repository currently has no commit or remote. After the owner explicitly
-authorizes staging and the first commit, verify that the checkout matches the
-reviewed file list. Stage only that list and scan the Git index.
+The candidate was committed and pushed to the owner-authorized private
+GitHub repository. Before any follow-up publication commit, verify that the
+checkout matches the reviewed file list. Stage only that list and scan the
+Git index. Do not expose private data or rewrite reviewed history.
 
 ```bash
 .venv/bin/python -m tools.publication_scan --verify-manifest --gate
 git add --pathspec-from-file=PUBLICATION_MANIFEST.txt
 .venv/bin/python -m tools.publication_scan --staged --verify-manifest --gate
 git diff --cached --stat
-git commit -m "Prepare PDP Shield 1.1.0rc4 research preview"
+git commit -m "Record rc4 release verification and Presidio comparison"
 ```
 
-Once the owner authorizes a push and identifies the destination and
-visibility, use the approved GitHub repository. For example, for an authorized
-existing remote named `origin` and a review branch:
+Once the owner authorizes a push, use the approved private repository.
+For example, for an authorized existing remote named `origin` and a review branch:
 
 ```bash
 git remote -v
