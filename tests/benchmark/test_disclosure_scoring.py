@@ -66,7 +66,9 @@ def test_cross_message_partial_scoring_and_unnecessary_edit():
         "unattributed_value_present": False,
     }
     assert score_disclosure(case, None) == {
-        "identifiers": {"blocked": 1}, "unnecessary_edit": None, "unattributed_value_present": False,
+        "identifiers": {"blocked": 1},
+        "unnecessary_edit": None,
+        "unattributed_value_present": False,
     }
 
 

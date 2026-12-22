@@ -9,9 +9,8 @@ from importlib.metadata import version
 from itertools import cycle
 from pathlib import Path
 
-from benchmarks.baselines.detectors import PRESIDIO_TYPES, PDP, Presidio, PresidioUnavailable
-from benchmarks.output import new_run_dir
-
+from ..baselines.detectors import PDP, PRESIDIO_TYPES, Presidio, PresidioUnavailable
+from ..output import new_run_dir
 from .disclosure import score_disclosure
 from .enforcement import run_gateway, summarize
 from .metrics import evaluate

@@ -83,11 +83,34 @@ jobs:
         run: |
           docker build --tag pdp-shield:rc-check .
           export PDP_SHIELD_TOKEN="$(python3 -c 'import secrets; print(secrets.token_urlsafe(32))')"
-          docker run --rm --detach --name pdp-rc-check -p 127.0.0.1:18000:8000 \
-            --cap-drop ALL --security-opt no-new-privileges -e PDP_SHIELD_TOKEN pdp-shield:rc-check
-          trap 'docker stop pdp-rc-check >/dev/null 2>&1 || true' EXIT
+          container="$(docker run --detach --name pdp-rc-check -p 127.0.0.1:18000:8000 \
+            --cap-drop ALL --security-opt no-new-privileges -e PDP_SHIELD_TOKEN pdp-shield:rc-check)"
+          cleanup() {
+            local status=$?
+            if (( status != 0 )); then
+              docker inspect --format 'Container status={{.State.Status}} exit={{.State.ExitCode}} oom-killed={{.State.OOMKilled}} error={{.State.Error}}' "$container" || true
+              docker logs --tail 100 "$container" || true
+            fi
+            docker rm --force "$container" >/dev/null || status=1
+            exit "$status"
+          }
+          trap cleanup EXIT
           base=http://127.0.0.1:18000
-          curl -fsS --retry 12 --retry-connrefused --retry-delay 1 "$base/ready"
+          ready=false
+          for ((attempt=1; attempt<=15; ++attempt)); do
+            if curl -fsS --connect-timeout 1 --max-time 2 "$base/ready"; then
+              ready=true
+              break
+            fi
+            if [[ "$(docker inspect --format '{{.State.Running}}' "$container")" != true ]]; then
+              break
+            fi
+            sleep 1
+          done
+          if [[ "$ready" != true ]]; then
+            echo "Gateway failed loopback readiness within 15 attempts." >&2
+            exit 1
+          fi
           curl -fsS -H "Authorization: Bearer $PDP_SHIELD_TOKEN" -H 'Content-Type: application/json' \
             --data '{"text":"Email: check@example.invalid"}' "$base/v1/sanitize" | grep -F '[EMAIL_1]'
           test "$(curl -sS -o /dev/null -w '%{http_code}' \

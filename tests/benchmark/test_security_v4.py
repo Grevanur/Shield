@@ -17,7 +17,9 @@ def test_v4_reproduces_frozen_jsonl_and_tracks_perturbations(tmp_path):
     generated = write(out, "holdout", HOLDOUT_SEED)
     frozen = json.loads((frozen_root / "manifest.json").read_text())
     text = [json.loads(line) for line in (frozen_root / "text.jsonl").read_bytes().splitlines()]
-    gateway = [json.loads(line) for line in (frozen_root / "gateway.jsonl").read_bytes().splitlines()]
+    gateway = [
+        json.loads(line) for line in (frozen_root / "gateway.jsonl").read_bytes().splitlines()
+    ]
     assert generated["files"] == frozen["files"]
     assert generated["contamination"] == frozen["contamination"]
     for filename in frozen["files"]:
